@@ -1,0 +1,6 @@
+{
+  "name": "VoiceVisit — ASHA Field Companion",
+  "description": "Voice-first AI visit logger and guideline assistant for India's ASHA community health workers.",
+  "requestFramePermissions": ["microphone"],
+  "majorCapabilities": ["MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"]
+}

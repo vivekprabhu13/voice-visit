@@ -1,0 +1,309 @@
+rules_version = '2';
+service cloud.firestore {
+  match /databases/{database}/documents {
+    // 1. Global Safety Net (Default-Deny)
+    match /{document=**} {
+      allow read, write: if false;
+    }
+
+    // --- Primitive Helpers ---
+    function isValidId(id) {
+      return id is string && id.size() >= 1 && id.size() <= 128 && id.matches('^[a-zA-Z0-9_\\-]+$');
+    }
+
+    function isValidShortId(id) {
+      return id is string && id.size() >= 1 && id.size() <= 32 && id.matches('^[a-zA-Z0-9_\\-]+$');
+    }
+
+    function isValidLogId(id) {
+      return id is string && id.size() >= 1 && id.size() <= 40 && id.matches('^[a-zA-Z0-9_\\-]+$');
+    }
+
+    function isValidIsoDate(val) {
+      return val is string && val.size() == 10 && val.matches('^[0-9]{4}-[0-9]{2}-[0-9]{2}$');
+    }
+
+    function incoming() {
+      return request.resource.data;
+    }
+
+    function existing() {
+      return resource.data;
+    }
+
+    function isSignedIn() {
+      return request.auth != null;
+    }
+
+    function isVerified() {
+      return isSignedIn() && request.auth.token.email_verified == true;
+    }
+
+    function isOwner(userId) {
+      return isVerified() && request.auth.uid == userId;
+    }
+
+    function isAdmin() {
+      return isVerified() && (
+        request.auth.token.email == 'vivekprabhu13@gmail.com' ||
+        exists(/databases/$(database)/documents/admins/$(request.auth.uid))
+      );
+    }
+
+    function userExists(userId) {
+      return exists(/databases/$(database)/documents/users/$(userId));
+    }
+
+    // --- Validation Blueprints ---
+    function isValidUserProfile(data) {
+      return data.keys().hasAll(['uid', 'displayName', 'role', 'seededDemo', 'createdAt', 'updatedAt'])
+        && data.keys().hasOnly(['uid', 'displayName', 'role', 'seededDemo', 'createdAt', 'updatedAt'])
+        && isValidId(data.uid)
+        && data.uid == request.auth.uid
+        && data.displayName is string && data.displayName.size() >= 1 && data.displayName.size() <= 100
+        && data.role is string && (data.role == 'asha' || data.role == 'supervisor')
+        && data.seededDemo is bool
+        && data.createdAt is timestamp
+        && data.updatedAt is timestamp;
+    }
+
+    function isValidUserPrivateInfo(data) {
+      return data.keys().hasAll(['uid', 'email', 'updatedAt'])
+        && data.keys().hasOnly(['uid', 'email', 'updatedAt'])
+        && isValidId(data.uid)
+        && data.uid == request.auth.uid
+        && data.email is string && data.email.size() >= 3 && data.email.size() <= 254
+        && data.updatedAt is timestamp;
+    }
+
+    function isValidPatient(data, expectedOwnerId) {
+      return data.keys().hasAll([
+          'id', 'ownerId', 'name', 'age', 'village', 'husbandName',
+          'stageType', 'stageMonths', 'lastBpSystolic', 'lastBpDiastolic',
+          'lastVisitDate', 'lastComments', 'createdAt', 'updatedAt'
+        ])
+        && data.keys().hasOnly([
+          'id', 'ownerId', 'name', 'age', 'village', 'husbandName',
+          'stageType', 'stageMonths', 'lastBpSystolic', 'lastBpDiastolic',
+          'lastVisitDate', 'lastComments', 'createdAt', 'updatedAt'
+        ])
+        && isValidShortId(data.id)
+        && isValidId(data.ownerId)
+        && data.ownerId == expectedOwnerId
+        && data.name is string && data.name.size() >= 1 && data.name.size() <= 100
+        && data.age is number && data.age >= 12 && data.age <= 65
+        && data.village is string && data.village.size() >= 1 && data.village.size() <= 80
+        && data.husbandName is string && data.husbandName.size() >= 1 && data.husbandName.size() <= 100
+        && data.stageType is string && (data.stageType == 'pregnant' || data.stageType == 'baby')
+        && data.stageMonths is number && data.stageMonths >= 0 && data.stageMonths <= 24
+        && data.lastBpSystolic is number && data.lastBpSystolic >= 40 && data.lastBpSystolic <= 300
+        && data.lastBpDiastolic is number && data.lastBpDiastolic >= 20 && data.lastBpDiastolic <= 200
+        && isValidIsoDate(data.lastVisitDate)
+        && data.lastComments is string && data.lastComments.size() <= 350
+        && data.createdAt is timestamp
+        && data.updatedAt is timestamp;
+    }
+
+    function isValidStringList(listVal, maxItems, maxItemLen) {
+      return listVal is list
+        && listVal.size() <= maxItems
+        && (listVal.size() == 0 || (listVal[0] is string && listVal[0].size() <= maxItemLen));
+    }
+
+    function isValidVisit(data, expectedOwnerId) {
+      return data.keys().hasAll([
+          'visitId', 'ownerId', 'patientId', 'patientName', 'village', 'husbandName',
+          'stageType', 'stageMonths', 'bpSystolic', 'bpDiastolic', 'comments',
+          'ashaDutiesCompleted', 'riskLevel', 'guidelineNotes', 'nextFollowupDate',
+          'approvalStatus', 'recordedAt', 'version', 'createdAt', 'updatedAt'
+        ])
+        && data.keys().hasOnly([
+          'visitId', 'ownerId', 'patientId', 'patientName', 'village', 'husbandName',
+          'stageType', 'stageMonths', 'bpSystolic', 'bpDiastolic', 'comments',
+          'ashaDutiesCompleted', 'riskLevel', 'guidelineNotes', 'nextFollowupDate',
+          'approvalStatus', 'recordedAt', 'version', 'createdAt', 'updatedAt'
+        ])
+        && isValidShortId(data.visitId)
+        && isValidId(data.ownerId)
+        && data.ownerId == expectedOwnerId
+        && isValidShortId(data.patientId)
+        && data.patientName is string && data.patientName.size() >= 1 && data.patientName.size() <= 100
+        && data.village is string && data.village.size() >= 1 && data.village.size() <= 80
+        && data.husbandName is string && data.husbandName.size() >= 1 && data.husbandName.size() <= 100
+        && data.stageType is string && (data.stageType == 'pregnant' || data.stageType == 'baby')
+        && data.stageMonths is number && data.stageMonths >= 0 && data.stageMonths <= 24
+        && data.bpSystolic is number && data.bpSystolic >= 40 && data.bpSystolic <= 300
+        && data.bpDiastolic is number && data.bpDiastolic >= 20 && data.bpDiastolic <= 200
+        && data.comments is string && data.comments.size() >= 1 && data.comments.size() <= 350
+        && isValidStringList(data.ashaDutiesCompleted, 15, 120)
+        && data.riskLevel is string && (data.riskLevel == 'normal' || data.riskLevel == 'elevated' || data.riskLevel == 'high_risk' || data.riskLevel == 'out_of_range')
+        && isValidStringList(data.guidelineNotes, 10, 250)
+        && isValidIsoDate(data.nextFollowupDate)
+        && data.approvalStatus is string && (data.approvalStatus == 'not_required' || data.approvalStatus == 'pending' || data.approvalStatus == 'approved' || data.approvalStatus == 'rejected')
+        && data.recordedAt is string && data.recordedAt.size() >= 4 && data.recordedAt.size() <= 25
+        && data.version is number && data.version >= 1 && data.version <= 50
+        && data.createdAt is timestamp
+        && data.updatedAt is timestamp;
+    }
+
+    function isValidActionLog(data, expectedOwnerId) {
+      return data.keys().hasAll([
+          'id', 'ownerId', 'timestamp', 'tool', 'summary', 'latencyMs', 'status', 'createdAt'
+        ])
+        && data.keys().hasOnly([
+          'id', 'ownerId', 'timestamp', 'tool', 'summary', 'latencyMs', 'status', 'createdAt'
+        ])
+        && isValidLogId(data.id)
+        && isValidId(data.ownerId)
+        && data.ownerId == expectedOwnerId
+        && data.timestamp is string && data.timestamp.size() >= 4 && data.timestamp.size() <= 25
+        && data.tool is string && data.tool.size() >= 1 && data.tool.size() <= 64
+        && data.summary is string && data.summary.size() >= 1 && data.summary.size() <= 250
+        && data.latencyMs is number && data.latencyMs >= 0 && data.latencyMs <= 600000
+        && data.status is string && (data.status == 'ok' || data.status == 'flagged' || data.status == 'warning' || data.status == 'undone')
+        && data.createdAt is timestamp;
+    }
+
+    // --- Collection Rules ---
+    match /users/{userId} {
+      allow get: if isValidId(userId) && (isOwner(userId) || isAdmin());
+      allow list: if isAdmin();
+
+      allow create: if isOwner(userId)
+        && isValidId(userId)
+        && isValidUserProfile(incoming())
+        && incoming().uid == userId
+        && incoming().createdAt == request.time
+        && incoming().updatedAt == request.time
+        && (incoming().role == 'asha' || isAdmin());
+
+      allow update: if (
+        isValidId(userId)
+        && isValidUserProfile(incoming())
+        && incoming().uid == existing().uid
+        && incoming().createdAt == existing().createdAt
+        && incoming().updatedAt == request.time
+        && (
+          (isAdmin() && incoming().diff(existing()).affectedKeys().hasOnly(['role', 'displayName', 'seededDemo', 'updatedAt'])) ||
+          (isOwner(userId) && existing().seededDemo == false && incoming().seededDemo == true && incoming().diff(existing()).affectedKeys().hasOnly(['seededDemo', 'updatedAt'])) ||
+          (isOwner(userId) && incoming().diff(existing()).affectedKeys().hasOnly(['displayName', 'updatedAt']))
+        )
+      );
+
+      allow delete: if false;
+
+      match /private/{docId} {
+        allow get: if isValidId(userId) && isValidId(docId) && isOwner(userId);
+        allow list: if isOwner(userId) && existing().uid == request.auth.uid;
+        allow create: if isOwner(userId)
+          && isValidId(userId)
+          && docId == 'info'
+          && isValidUserPrivateInfo(incoming())
+          && incoming().updatedAt == request.time;
+        allow update: if isOwner(userId)
+          && isValidId(userId)
+          && docId == 'info'
+          && isValidUserPrivateInfo(incoming())
+          && incoming().uid == existing().uid
+          && incoming().updatedAt == request.time
+          && incoming().diff(existing()).affectedKeys().hasOnly(['email', 'updatedAt']);
+        allow delete: if false;
+      }
+
+      match /patients/{patientId} {
+        allow get: if isValidId(userId) && isValidShortId(patientId) && (isOwner(userId) || isAdmin());
+        allow list: if (isOwner(userId) || isAdmin()) && existing().ownerId == userId;
+
+        allow create: if isOwner(userId)
+          && isValidId(userId)
+          && isValidShortId(patientId)
+          && isValidPatient(incoming(), userId)
+          && incoming().id == patientId
+          && incoming().createdAt == request.time
+          && incoming().updatedAt == request.time
+          && userExists(userId);
+
+        allow update: if (
+          isValidId(userId)
+          && isValidShortId(patientId)
+          && isValidPatient(incoming(), userId)
+          && incoming().id == existing().id
+          && incoming().ownerId == existing().ownerId
+          && incoming().createdAt == existing().createdAt
+          && incoming().updatedAt == request.time
+          && userExists(userId)
+          && (
+            (isOwner(userId) && incoming().diff(existing()).affectedKeys().hasOnly([
+              'stageType', 'stageMonths', 'lastBpSystolic', 'lastBpDiastolic',
+              'lastVisitDate', 'lastComments', 'updatedAt'
+            ])) ||
+            (isOwner(userId) && incoming().diff(existing()).affectedKeys().hasOnly([
+              'name', 'age', 'village', 'husbandName', 'stageType', 'stageMonths',
+              'lastBpSystolic', 'lastBpDiastolic', 'lastVisitDate', 'lastComments', 'updatedAt'
+            ])) ||
+            (isAdmin() && incoming().diff(existing()).affectedKeys().hasOnly([
+              'name', 'age', 'village', 'husbandName', 'stageType', 'stageMonths',
+              'lastBpSystolic', 'lastBpDiastolic', 'lastVisitDate', 'lastComments', 'updatedAt'
+            ]))
+          )
+        );
+
+        allow delete: if isValidId(userId) && isValidShortId(patientId) && (isOwner(userId) || isAdmin());
+      }
+
+      match /visits/{visitId} {
+        allow get: if isValidId(userId) && isValidShortId(visitId) && (isOwner(userId) || isAdmin());
+        allow list: if (isOwner(userId) || isAdmin()) && existing().ownerId == userId;
+
+        allow create: if isOwner(userId)
+          && isValidId(userId)
+          && isValidShortId(visitId)
+          && isValidVisit(incoming(), userId)
+          && incoming().visitId == visitId
+          && incoming().createdAt == request.time
+          && incoming().updatedAt == request.time
+          && userExists(userId)
+          && exists(/databases/$(database)/documents/users/$(userId)/patients/$(incoming().patientId));
+
+        allow update: if (
+          isValidId(userId)
+          && isValidShortId(visitId)
+          && isValidVisit(incoming(), userId)
+          && incoming().visitId == existing().visitId
+          && incoming().ownerId == existing().ownerId
+          && incoming().patientId == existing().patientId
+          && incoming().createdAt == existing().createdAt
+          && incoming().updatedAt == request.time
+          && userExists(userId)
+          && (
+            (isAdmin() && incoming().diff(existing()).affectedKeys().hasOnly(['approvalStatus', 'comments', 'updatedAt'])) ||
+            (
+              isOwner(userId)
+              && existing().approvalStatus == 'pending'
+              && (incoming().approvalStatus == 'approved' || incoming().approvalStatus == 'rejected')
+              && incoming().diff(existing()).affectedKeys().hasOnly(['approvalStatus', 'updatedAt'])
+            )
+          )
+        );
+
+        allow delete: if isValidId(userId) && isValidShortId(visitId) && (isOwner(userId) || isAdmin());
+      }
+
+      match /actionLogs/{logId} {
+        allow get: if isValidId(userId) && isValidLogId(logId) && (isOwner(userId) || isAdmin());
+        allow list: if (isOwner(userId) || isAdmin()) && existing().ownerId == userId;
+
+        allow create: if isOwner(userId)
+          && isValidId(userId)
+          && isValidLogId(logId)
+          && isValidActionLog(incoming(), userId)
+          && incoming().id == logId
+          && incoming().createdAt == request.time
+          && userExists(userId);
+
+        allow update: if false;
+        allow delete: if isValidId(userId) && isValidLogId(logId) && (isOwner(userId) || isAdmin());
+      }
+    }
+  }
+}

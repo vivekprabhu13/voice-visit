@@ -1,0 +1,338 @@
+{
+  "entities": {
+    "UserProfile": {
+      "title": "UserProfile",
+      "description": "Authenticated ASHA worker or Supervisor workspace profile without PII.",
+      "type": "object",
+      "properties": {
+        "uid": {
+          "type": "string",
+          "minLength": 1,
+          "maxLength": 128,
+          "pattern": "^[a-zA-Z0-9_\\-]+$"
+        },
+        "displayName": {
+          "type": "string",
+          "minLength": 1,
+          "maxLength": 100
+        },
+        "role": {
+          "type": "string",
+          "enum": ["asha", "supervisor"]
+        },
+        "seededDemo": {
+          "type": "boolean"
+        },
+        "createdAt": {
+          "type": "string",
+          "format": "date-time"
+        },
+        "updatedAt": {
+          "type": "string",
+          "format": "date-time"
+        }
+      },
+      "required": ["uid", "displayName", "role", "seededDemo", "createdAt", "updatedAt"]
+    },
+    "UserPrivateInfo": {
+      "title": "UserPrivateInfo",
+      "description": "Strictly isolated PII document for the authenticated user.",
+      "type": "object",
+      "properties": {
+        "uid": {
+          "type": "string",
+          "minLength": 1,
+          "maxLength": 128,
+          "pattern": "^[a-zA-Z0-9_\\-]+$"
+        },
+        "email": {
+          "type": "string",
+          "format": "email",
+          "maxLength": 254
+        },
+        "updatedAt": {
+          "type": "string",
+          "format": "date-time"
+        }
+      },
+      "required": ["uid", "email", "updatedAt"]
+    },
+    "Patient": {
+      "title": "Patient",
+      "description": "Beneficiary woman patient record owned by an ASHA worker workspace.",
+      "type": "object",
+      "properties": {
+        "id": {
+          "type": "string",
+          "minLength": 1,
+          "maxLength": 32,
+          "pattern": "^[a-zA-Z0-9_\\-]+$"
+        },
+        "ownerId": {
+          "type": "string",
+          "minLength": 1,
+          "maxLength": 128,
+          "pattern": "^[a-zA-Z0-9_\\-]+$"
+        },
+        "name": {
+          "type": "string",
+          "minLength": 1,
+          "maxLength": 100
+        },
+        "age": {
+          "type": "number"
+        },
+        "village": {
+          "type": "string",
+          "minLength": 1,
+          "maxLength": 80
+        },
+        "husbandName": {
+          "type": "string",
+          "minLength: 1,
+          "maxLength": 100
+        },
+        "stageType": {
+          "type": "string",
+          "enum": ["pregnant", "baby"]
+        },
+        "stageMonths": {
+          "type": "number"
+        },
+        "lastBpSystolic": {
+          "type": "number"
+        },
+        "lastBpDiastolic": {
+          "type": "number"
+        },
+        "lastVisitDate": {
+          "type": "string",
+          "minLength": 10,
+          "maxLength": 10,
+          "pattern": "^[0-9]{4}-[0-9]{2}-[0-9]{2}$"
+        },
+        "lastComments": {
+          "type": "string",
+          "maxLength": 350
+        },
+        "createdAt": {
+          "type": "string",
+          "format": "date-time"
+        },
+        "updatedAt": {
+          "type": "string",
+          "format": "date-time"
+        }
+      },
+      "required": [
+        "id",
+        "ownerId",
+        "name",
+        "age",
+        "village",
+        "husbandName",
+        "stageType",
+        "stageMonths",
+        "lastBpSystolic",
+        "lastBpDiastolic",
+        "lastVisitDate",
+        "lastComments",
+        "createdAt",
+        "updatedAt"
+      ]
+    },
+    "Visit": {
+      "title": "Visit",
+      "description": "Confirmed ASHA home visit record referencing an existing patient.",
+      "type": "object",
+      "properties": {
+        "visitId": {
+          "type": "string",
+          "minLength": 1,
+          "maxLength": 32,
+          "pattern": "^[a-zA-Z0-9_\\-]+$"
+        },
+        "ownerId": {
+          "type": "string",
+          "minLength": 1,
+          "maxLength": 128,
+          "pattern": "^[a-zA-Z0-9_\\-]+$"
+        },
+        "patientId": {
+          "type": "string",
+          "minLength": 1,
+          "maxLength": 32,
+          "pattern": "^[a-zA-Z0-9_\\-]+$"
+        },
+        "patientName": {
+          "type": "string",
+          "minLength": 1,
+          "maxLength": 100
+        },
+        "village": {
+          "type": "string",
+          "minLength": 1,
+          "maxLength": 80
+        },
+        "husbandName": {
+          "type": "string",
+          "minLength": 1,
+          "maxLength": 100
+        },
+        "stageType": {
+          "type": "string",
+          "enum": ["pregnant", "baby"]
+        },
+        "stageMonths": {
+          "type": "number"
+        },
+        "bpSystolic": {
+          "type": "number"
+        },
+        "bpDiastolic": {
+          "type": "number"
+        },
+        "comments": {
+          "type": "string",
+          "minLength": 1,
+          "maxLength": 350
+        },
+        "ashaDutiesCompleted": {
+          "type": "array"
+        },
+        "riskLevel": {
+          "type": "string",
+          "enum": ["normal", "elevated", "high_risk", "out_of_range"]
+        },
+        "guidelineNotes": {
+          "type": "array"
+        },
+        "nextFollowupDate": {
+          "type": "string",
+          "minLength": 10,
+          "maxLength": 10,
+          "pattern": "^[0-9]{4}-[0-9]{2}-[0-9]{2}$"
+        },
+        "approvalStatus": {
+          "type": "string",
+          "enum": ["not_required", "pending", "approved", "rejected"]
+        },
+        "recordedAt": {
+          "type": "string",
+          "minLength": 4,
+          "maxLength": 25
+        },
+        "version": {
+          "type": "number"
+        },
+        "createdAt": {
+          "type": "string",
+          "format": "date-time"
+        },
+        "updatedAt": {
+          "type": "string",
+          "format": "date-time"
+        }
+      },
+      "required": [
+        "visitId",
+        "ownerId",
+        "patientId",
+        "patientName",
+        "village",
+        "husbandName",
+        "stageType",
+        "stageMonths",
+        "bpSystolic",
+        "bpDiastolic",
+        "comments",
+        "ashaDutiesCompleted",
+        "riskLevel",
+        "guidelineNotes",
+        "nextFollowupDate",
+        "approvalStatus",
+        "recordedAt",
+        "version",
+        "createdAt",
+        "updatedAt"
+      ]
+    },
+    "ActionLog": {
+      "title": "ActionLog",
+      "description": "Immutable audit log entry for VoiceVisit tool executions and supervisor actions.",
+      "type": "object",
+      "properties": {
+        "id": {
+          "type": "string",
+          "minLength": 1,
+          "maxLength": 40,
+          "pattern": "^[a-zA-Z0-9_\\-]+$"
+        },
+        "ownerId": {
+          "type": "string",
+          "minLength": 1,
+          "maxLength": 128,
+          "pattern": "^[a-zA-Z0-9_\\-]+$"
+        },
+        "timestamp": {
+          "type": "string",
+          "minLength": 4,
+          "maxLength": 25
+        },
+        "tool": {
+          "type": "string",
+          "minLength": 1,
+          "maxLength": 64
+        },
+        "summary": {
+          "type": "string",
+          "minLength": 1,
+          "maxLength": 250
+        },
+        "latencyMs": {
+          "type": "number"
+        },
+        "status": {
+          "type": "string",
+          "enum": ["ok", "flagged", "warning", "undone"]
+        },
+        "createdAt": {
+          "type": "string",
+          "format": "date-time"
+        }
+      },
+      "required": [
+        "id",
+        "ownerId",
+        "timestamp",
+        "tool",
+        "summary",
+        "latencyMs",
+        "status",
+        "createdAt"
+      ]
+    }
+  },
+  "firestore": {
+    "/users/{userId}": {
+      "schema": { "$ref": "#/entities/UserProfile" },
+      "description": "Authenticated user workspace document (non-PII)."
+    },
+    "/users/{userId}/private/{docId}": {
+      "schema": { "$ref": "#/entities/UserPrivateInfo" },
+      "description": "Isolated PII document storing verified email for owner-only access."
+    },
+    "/users/{userId}/patients/{patientId}": {
+      "schema": { "$ref": "#/entities/Patient" },
+      "description": "Beneficiary patient registry scoped to the owner user workspace."
+    },
+    "/users/{userId}/visits/{visitId}": {
+      "schema": { "$ref": "#/entities/Visit" },
+      "description": "Saved ASHA home visit records scoped to the owner user workspace."
+    },
+    "/users/{userId}/actionLogs/{logId}": {
+      "schema": { "$ref": "#/entities/ActionLog" },
+      "description": "Tool execution and referral decision audit timeline scoped to the owner user."
+    }
+  }
+}

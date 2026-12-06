@@ -1,0 +1,2895 @@
+[
+  {
+    "textPayload": "starting build \"436748a8-2c7b-4931-b6b2-8d27e3b42053\" using release legacy\n",
+    "insertId": "436748a8-2c7b-4931-b6b2-8d27e3b42053-0",
+    "resource": {
+      "type": "build",
+      "labels": {
+        "project_id": "build-with-gemini-516911",
+        "build_trigger_id": "",
+        "build_id": "436748a8-2c7b-4931-b6b2-8d27e3b42053"
+      }
+    },
+    "timestamp": "2026-12-06T11:53:19.595038795Z",
+    "severity": "INFO",
+    "labels": {
+      "build_step": "MAIN",
+      "build_tags": "p-run,r-buildpacks,b-universal_builder_20261118a_RC00,service_voicevisit-app"
+    },
+    "logName": "projects/build-with-gemini-516911/logs/cloudbuild",
+    "receiveTimestamp": "2026-12-06T11:53:20.684739004Z"
+  },
+  {
+    "textPayload": "FETCHSOURCE",
+    "insertId": "436748a8-2c7b-4931-b6b2-8d27e3b42053-1",
+    "resource": {
+      "type": "build",
+      "labels": {
+        "build_trigger_id": "",
+        "project_id": "build-with-gemini-516911",
+        "build_id": "436748a8-2c7b-4931-b6b2-8d27e3b42053"
+      }
+    },
+    "timestamp": "2026-12-06T11:53:19.595222046Z",
+    "severity": "INFO",
+    "labels": {
+      "build_tags": "p-run,r-buildpacks,b-universal_builder_20261118a_RC00,service_voicevisit-app",
+      "build_step": "MAIN"
+    },
+    "logName": "projects/build-with-gemini-516911/logs/cloudbuild",
+    "receiveTimestamp": "2026-12-06T11:53:20.684739004Z"
+  },
+  {
+    "textPayload": "BUILD",
+    "insertId": "436748a8-2c7b-4931-b6b2-8d27e3b42053-2",
+    "resource": {
+      "type": "build",
+      "labels": {
+        "build_id": "436748a8-2c7b-4931-b6b2-8d27e3b42053",
+        "project_id": "build-with-gemini-516911",
+        "build_trigger_id": ""
+      }
+    },
+    "timestamp": "2026-12-06T11:53:19.595306630Z",
+    "severity": "INFO",
+    "labels": {
+      "build_tags": "p-run,r-buildpacks,b-universal_builder_20261118a_RC00,service_voicevisit-app",
+      "build_step": "MAIN"
+    },
+    "logName": "projects/build-with-gemini-516911/logs/cloudbuild",
+    "receiveTimestamp": "2026-12-06T11:53:20.684739004Z"
+  },
+  {
+    "textPayload": "Pulling image: asia-southeast1-docker.pkg.dev/serverless-runtimes/google-24-full/builder/universal:universal_builder_20261118a_RC00",
+    "insertId": "436748a8-2c7b-4931-b6b2-8d27e3b42053-3",
+    "resource": {
+      "type": "build",
+      "labels": {
+        "project_id": "build-with-gemini-516911",
+        "build_id": "436748a8-2c7b-4931-b6b2-8d27e3b42053",
+        "build_trigger_id": ""
+      }
+    },
+    "timestamp": "2026-12-06T11:53:20.370680472Z",
+    "severity": "INFO",
+    "labels": {
+      "build_tags": "p-run,r-buildpacks,b-universal_builder_20261118a_RC00,service_voicevisit-app"
+    },
+    "logName": "projects/build-with-gemini-516911/logs/cloudbuild",
+    "receiveTimestamp": "2026-12-06T11:53:20.684739004Z"
+  },
+  {
+    "textPayload": "universal_builder_20261118a_RC00: Pulling from serverless-runtimes/google-24-full/builder/universal",
+    "insertId": "436748a8-2c7b-4931-b6b2-8d27e3b42053-4",
+    "resource": {
+      "type": "build",
+      "labels": {
+        "build_id": "436748a8-2c7b-4931-b6b2-8d27e3b42053",
+        "build_trigger_id": "",
+        "project_id": "build-with-gemini-516911"
+      }
+    },
+    "timestamp": "2026-12-06T11:53:21.428553788Z",
+    "severity": "INFO",
+    "labels": {
+      "build_tags": "p-run,r-buildpacks,b-universal_builder_20261118a_RC00,service_voicevisit-app"
+    },
+    "logName": "projects/build-with-gemini-516911/logs/cloudbuild",
+    "receiveTimestamp": "2026-12-06T11:53:21.619847250Z"
+  },
+  {
+    "textPayload": "6a7d1d6746ce: Already exists",
+    "insertId": "436748a8-2c7b-4931-b6b2-8d27e3b42053-5",
+    "resource": {
+      "type": "build",
+      "labels": {
+        "build_trigger_id": "",
+        "build_id": "436748a8-2c7b-4931-b6b2-8d27e3b42053",
+        "project_id": "build-with-gemini-516911"
+      }
+    },
+    "timestamp": "2026-12-06T11:53:21.429491709Z",
+    "severity": "INFO",
+    "labels": {
+      "build_tags": "p-run,r-buildpacks,b-universal_builder_20261118a_RC00,service_voicevisit-app"
+    },
+    "logName": "projects/build-with-gemini-516911/logs/cloudbuild",
+    "receiveTimestamp": "2026-12-06T11:53:21.619847250Z"
+  },
+  {
+    "textPayload": "f69e7c80b5b8: Already exists",
+    "insertId": "436748a8-2c7b-4931-b6b2-8d27e3b42053-6",
+    "resource": {
+      "type": "build",
+      "labels": {
+        "build_trigger_id": "",
+        "project_id": "build-with-gemini-516911",
+        "build_id": "436748a8-2c7b-4931-b6b2-8d27e3b42053"
+      }
+    },
+    "timestamp": "2026-12-06T11:53:21.446501296Z",
+    "severity": "INFO",
+    "labels": {
+      "build_tags": "p-run,r-buildpacks,b-universal_builder_20261118a_RC00,service_voicevisit-app"
+    },
+    "logName": "projects/build-with-gemini-516911/logs/cloudbuild",
+    "receiveTimestamp": "2026-12-06T11:53:21.619847250Z"
+  },
+  {
+    "textPayload": "e80fcdc14524: Already exists",
+    "insertId": "436748a8-2c7b-4931-b6b2-8d27e3b42053-7",
+    "resource": {
+      "type": "build",
+      "labels": {
+        "project_id": "build-with-gemini-516911",
+        "build_trigger_id": "",
+        "build_id": "436748a8-2c7b-4931-b6b2-8d27e3b42053"
+      }
+    },
+    "timestamp": "2026-12-06T11:53:21.456909702Z",
+    "severity": "INFO",
+    "labels": {
+      "build_tags": "p-run,r-buildpacks,b-universal_builder_20261118a_RC00,service_voicevisit-app"
+    },
+    "logName": "projects/build-with-gemini-516911/logs/cloudbuild",
+    "receiveTimestamp": "2026-12-06T11:53:21.619847250Z"
+  },
+  {
+    "textPayload": "bed641ae2b72: Pulling fs layer",
+    "insertId": "436748a8-2c7b-4931-b6b2-8d27e3b42053-8",
+    "resource": {
+      "type": "build",
+      "labels": {
+        "build_id": "436748a8-2c7b-4931-b6b2-8d27e3b42053",
+        "project_id": "build-with-gemini-516911",
+        "build_trigger_id": ""
+      }
+    },
+    "timestamp": "2026-12-06T11:53:21.471166408Z",
+    "severity": "INFO",
+    "labels": {
+      "build_tags": "p-run,r-buildpacks,b-universal_builder_20261118a_RC00,service_voicevisit-app"
+    },
+    "logName": "projects/build-with-gemini-516911/logs/cloudbuild",
+    "receiveTimestamp": "2026-12-06T11:53:21.619847250Z"
+  },
+  {
+    "textPayload": "f46558075c4a: Pulling fs layer",
+    "insertId": "436748a8-2c7b-4931-b6b2-8d27e3b42053-9",
+    "resource": {
+      "type": "build",
+      "labels": {
+        "build_id": "436748a8-2c7b-4931-b6b2-8d27e3b42053",
+        "project_id": "build-with-gemini-516911",
+        "build_trigger_id": ""
+      }
+    },
+    "timestamp": "2026-12-06T11:53:21.471217360Z",
+    "severity": "INFO",
+    "labels": {
+      "build_tags": "p-run,r-buildpacks,b-universal_builder_20261118a_RC00,service_voicevisit-app"
+    },
+    "logName": "projects/build-with-gemini-516911/logs/cloudbuild",
+    "receiveTimestamp": "2026-12-06T11:53:21.619847250Z"
+  },
+  {
+    "textPayload": "fe0a88c014e5: Pulling fs layer",
+    "insertId": "436748a8-2c7b-4931-b6b2-8d27e3b42053-10",
+    "resource": {
+      "type": "build",
+      "labels": {
+        "build_trigger_id": "",
+        "project_id": "build-with-gemini-516911",
+        "build_id": "436748a8-2c7b-4931-b6b2-8d27e3b42053"
+      }
+    },
+    "timestamp": "2026-12-06T11:53:21.471219027Z",
+    "severity": "INFO",
+    "labels": {
+      "build_tags": "p-run,r-buildpacks,b-universal_builder_20261118a_RC00,service_voicevisit-app"
+    },
+    "logName": "projects/build-with-gemini-516911/logs/cloudbuild",
+    "receiveTimestamp": "2026-12-06T11:53:21.619847250Z"
+  },
+  {
+    "textPayload": "50979f0f2b17: Pulling fs layer",
+    "insertId": "436748a8-2c7b-4931-b6b2-8d27e3b42053-11",
+    "resource": {
+      "type": "build",
+      "labels": {
+        "build_id": "436748a8-2c7b-4931-b6b2-8d27e3b42053",
+        "project_id": "build-with-gemini-516911",
+        "build_trigger_id": ""
+      }
+    },
+    "timestamp": "2026-12-06T11:53:21.471219638Z",
+    "severity": "INFO",
+    "labels": {
+      "build_tags": "p-run,r-buildpacks,b-universal_builder_20261118a_RC00,service_voicevisit-app"
+    },
+    "logName": "projects/build-with-gemini-516911/logs/cloudbuild",
+    "receiveTimestamp": "2026-12-06T11:53:21.619847250Z"
+  },
+  {
+    "textPayload": "020224c53444: Pulling fs layer",
+    "insertId": "436748a8-2c7b-4931-b6b2-8d27e3b42053-12",
+    "resource": {
+      "type": "build",
+      "labels": {
+        "build_trigger_id": "",
+        "project_id": "build-with-gemini-516911",
+        "build_id": "436748a8-2c7b-4931-b6b2-8d27e3b42053"
+      }
+    },
+    "timestamp": "2026-12-06T11:53:21.471548624Z",
+    "severity": "INFO",
+    "labels": {
+      "build_tags": "p-run,r-buildpacks,b-universal_builder_20261118a_RC00,service_voicevisit-app"
+    },
+    "logName": "projects/build-with-gemini-516911/logs/cloudbuild",
+    "receiveTimestamp": "2026-12-06T11:53:21.619847250Z"
+  },
+  {
+    "textPayload": "b9e3a2d262db: Pulling fs layer",
+    "insertId": "436748a8-2c7b-4931-b6b2-8d27e3b42053-13",
+    "resource": {
+      "type": "build",
+      "labels": {
+        "build_id": "436748a8-2c7b-4931-b6b2-8d27e3b42053",
+        "project_id": "build-with-gemini-516911",
+        "build_trigger_id": ""
+      }
+    },
+    "timestamp": "2026-12-06T11:53:21.473126785Z",
+    "severity": "INFO",
+    "labels": {
+      "build_tags": "p-run,r-buildpacks,b-universal_builder_20261118a_RC00,service_voicevisit-app"
+    },
+    "logName": "projects/build-with-gemini-516911/logs/cloudbuild",
+    "receiveTimestamp": "2026-12-06T11:53:21.619847250Z"
+  },
+  {
+    "textPayload": "cf61c145d95d: Pulling fs layer",
+    "insertId": "436748a8-2c7b-4931-b6b2-8d27e3b42053-14",
+    "resource": {
+      "type": "build",
+      "labels": {
+        "build_trigger_id": "",
+        "build_id": "436748a8-2c7b-4931-b6b2-8d27e3b42053",
+        "project_id": "build-with-gemini-516911"
+      }
+    },
+    "timestamp": "2026-12-06T11:53:21.473140986Z",
+    "severity": "INFO",
+    "labels": {
+      "build_tags": "p-run,r-buildpacks,b-universal_builder_20261118a_RC00,service_voicevisit-app"
+    },
+    "logName": "projects/build-with-gemini-516911/logs/cloudbuild",
+    "receiveTimestamp": "2026-12-06T11:53:21.619847250Z"
+  },
+  {
+    "textPayload": "01bf35e32f5c: Pulling fs layer",
+    "insertId": "436748a8-2c7b-4931-b6b2-8d27e3b42053-15",
+    "resource": {
+      "type": "build",
+      "labels": {
+        "project_id": "build-with-gemini-516911",
+        "build_trigger_id": "",
+        "build_id": "436748a8-2c7b-4931-b6b2-8d27e3b42053"
+      }
+    },
+    "timestamp": "2026-12-06T11:53:21.473142965Z",
+    "severity": "INFO",
+    "labels": {
+      "build_tags": "p-run,r-buildpacks,b-universal_builder_20261118a_RC00,service_voicevisit-app"
+    },
+    "logName": "projects/build-with-gemini-516911/logs/cloudbuild",
+    "receiveTimestamp": "2026-12-06T11:53:21.619847250Z"
+  },
+  {
+    "textPayload": "4f4fb700ef54: Pulling fs layer",
+    "insertId": "436748a8-2c7b-4931-b6b2-8d27e3b42053-16",
+    "resource": {
+      "type": "build",
+      "labels": {
+        "project_id": "build-with-gemini-516911",
+        "build_id": "436748a8-2c7b-4931-b6b2-8d27e3b42053",
+        "build_trigger_id": ""
+      }
+    },
+    "timestamp": "2026-12-06T11:53:21.473143883Z",
+    "severity": "INFO",
+    "labels": {
+      "build_tags": "p-run,r-buildpacks,b-universal_builder_20261118a_RC00,service_voicevisit-app"
+    },
+    "logName": "projects/build-with-gemini-516911/logs/cloudbuild",
+    "receiveTimestamp": "2026-12-06T11:53:21.619847250Z"
+  },
+  {
+    "textPayload": "cf61c145d95d: Waiting",
+    "insertId": "436748a8-2c7b-4931-b6b2-8d27e3b42053-17",
+    "resource": {
+      "type": "build",
+      "labels": {
+        "project_id": "build-with-gemini-516911",
+        "build_id": "436748a8-2c7b-4931-b6b2-8d27e3b42053",
+        "build_trigger_id": ""
+      }
+    },
+    "timestamp": "2026-12-06T11:53:21.474317326Z",
+    "severity": "INFO",
+    "labels": {
+      "build_tags": "p-run,r-buildpacks,b-universal_builder_20261118a_RC00,service_voicevisit-app"
+    },
+    "logName": "projects/build-with-gemini-516911/logs/cloudbuild",
+    "receiveTimestamp": "2026-12-06T11:53:21.619847250Z"
+  },
+  {
+    "textPayload": "01bf35e32f5c: Waiting",
+    "insertId": "436748a8-2c7b-4931-b6b2-8d27e3b42053-18",
+    "resource": {
+      "type": "build",
+      "labels": {
+        "project_id": "build-with-gemini-516911",
+        "build_trigger_id": "",
+        "build_id": "436748a8-2c7b-4931-b6b2-8d27e3b42053"
+      }
+    },
+    "timestamp": "2026-12-06T11:53:21.474330560Z",
+    "severity": "INFO",
+    "labels": {
+      "build_tags": "p-run,r-buildpacks,b-universal_builder_20261118a_RC00,service_voicevisit-app"
+    },
+    "logName": "projects/build-with-gemini-516911/logs/cloudbuild",
+    "receiveTimestamp": "2026-12-06T11:53:21.619847250Z"
+  },
+  {
+    "textPayload": "4f4fb700ef54: Waiting",
+    "insertId": "436748a8-2c7b-4931-b6b2-8d27e3b42053-19",
+    "resource": {
+      "type": "build",
+      "labels": {
+        "build_trigger_id": "",
+        "project_id": "build-with-gemini-516911",
+        "build_id": "436748a8-2c7b-4931-b6b2-8d27e3b42053"
+      }
+    },
+    "timestamp": "2026-12-06T11:53:21.474332023Z",
+    "severity": "INFO",
+    "labels": {
+      "build_tags": "p-run,r-buildpacks,b-universal_builder_20261118a_RC00,service_voicevisit-app"
+    },
+    "logName": "projects/build-with-gemini-516911/logs/cloudbuild",
+    "receiveTimestamp": "2026-12-06T11:53:21.619847250Z"
+  },
+  {
+    "textPayload": "fe0a88c014e5: Verifying Checksum",
+    "insertId": "436748a8-2c7b-4931-b6b2-8d27e3b42053-20",
+    "resource": {
+      "type": "build",
+      "labels": {
+        "build_trigger_id": "",
+        "project_id": "build-with-gemini-516911",
+        "build_id": "436748a8-2c7b-4931-b6b2-8d27e3b42053"
+      }
+    },
+    "timestamp": "2026-12-06T11:53:21.623367290Z",
+    "severity": "INFO",
+    "labels": {
+      "build_tags": "p-run,r-buildpacks,b-universal_builder_20261118a_RC00,service_voicevisit-app"
+    },
+    "logName": "projects/build-with-gemini-516911/logs/cloudbuild",
+    "receiveTimestamp": "2026-12-06T11:53:22.619395522Z"
+  },
+  {
+    "textPayload": "fe0a88c014e5: Download complete",
+    "insertId": "436748a8-2c7b-4931-b6b2-8d27e3b42053-21",
+    "resource": {
+      "type": "build",
+      "labels": {
+        "build_id": "436748a8-2c7b-4931-b6b2-8d27e3b42053",
+        "project_id": "build-with-gemini-516911",
+        "build_trigger_id": ""
+      }
+    },
+    "timestamp": "2026-12-06T11:53:21.623384211Z",
+    "severity": "INFO",
+    "labels": {
+      "build_tags": "p-run,r-buildpacks,b-universal_builder_20261118a_RC00,service_voicevisit-app"
+    },
+    "logName": "projects/build-with-gemini-516911/logs/cloudbuild",
+    "receiveTimestamp": "2026-12-06T11:53:22.619395522Z"
+  },
+  {
+    "textPayload": "b9e3a2d262db: Verifying Checksum",
+    "insertId": "436748a8-2c7b-4931-b6b2-8d27e3b42053-22",
+    "resource": {
+      "type": "build",
+      "labels": {
+        "project_id": "build-with-gemini-516911",
+        "build_id": "436748a8-2c7b-4931-b6b2-8d27e3b42053",
+        "build_trigger_id": ""
+      }
+    },
+    "timestamp": "2026-12-06T11:53:21.623385350Z",
+    "severity": "INFO",
+    "labels": {
+      "build_tags": "p-run,r-buildpacks,b-universal_builder_20261118a_RC00,service_voicevisit-app"
+    },
+    "logName": "projects/build-with-gemini-516911/logs/cloudbuild",
+    "receiveTimestamp": "2026-12-06T11:53:22.619395522Z"
+  },
+  {
+    "textPayload": "b9e3a2d262db: Download complete",
+    "insertId": "436748a8-2c7b-4931-b6b2-8d27e3b42053-23",
+    "resource": {
+      "type": "build",
+      "labels": {
+        "build_trigger_id": "",
+        "build_id": "436748a8-2c7b-4931-b6b2-8d27e3b42053",
+        "project_id": "build-with-gemini-516911"
+      }
+    },
+    "timestamp": "2026-12-06T11:53:21.623386115Z",
+    "severity": "INFO",
+    "labels": {
+      "build_tags": "p-run,r-buildpacks,b-universal_builder_20261118a_RC00,service_voicevisit-app"
+    },
+    "logName": "projects/build-with-gemini-516911/logs/cloudbuild",
+    "receiveTimestamp": "2026-12-06T11:53:22.619395522Z"
+  },
+  {
+    "textPayload": "020224c53444: Verifying Checksum",
+    "insertId": "436748a8-2c7b-4931-b6b2-8d27e3b42053-24",
+    "resource": {
+      "type": "build",
+      "labels": {
+        "build_id": "436748a8-2c7b-4931-b6b2-8d27e3b42053",
+        "build_trigger_id": "",
+        "project_id": "build-with-gemini-516911"
+      }
+    },
+    "timestamp": "2026-12-06T11:53:21.712515127Z",
+    "severity": "INFO",
+    "labels": {
+      "build_tags": "p-run,r-buildpacks,b-universal_builder_20261118a_RC00,service_voicevisit-app"
+    },
+    "logName": "projects/build-with-gemini-516911/logs/cloudbuild",
+    "receiveTimestamp": "2026-12-06T11:53:22.619395522Z"
+  },
+  {
+    "textPayload": "020224c53444: Download complete",
+    "insertId": "436748a8-2c7b-4931-b6b2-8d27e3b42053-25",
+    "resource": {
+      "type": "build",
+      "labels": {
+        "project_id": "build-with-gemini-516911",
+        "build_trigger_id": "",
+        "build_id": "436748a8-2c7b-4931-b6b2-8d27e3b42053"
+      }
+    },
+    "timestamp": "2026-12-06T11:53:21.712529934Z",
+    "severity": "INFO",
+    "labels": {
+      "build_tags": "p-run,r-buildpacks,b-universal_builder_20261118a_RC00,service_voicevisit-app"
+    },
+    "logName": "projects/build-with-gemini-516911/logs/cloudbuild",
+    "receiveTimestamp": "2026-12-06T11:53:22.619395522Z"
+  },
+  {
+    "textPayload": "f46558075c4a: Verifying Checksum",
+    "insertId": "436748a8-2c7b-4931-b6b2-8d27e3b42053-26",
+    "resource": {
+      "type": "build",
+      "labels": {
+        "build_id": "436748a8-2c7b-4931-b6b2-8d27e3b42053",
+        "build_trigger_id": "",
+        "project_id": "build-with-gemini-516911"
+      }
+    },
+    "timestamp": "2026-12-06T11:53:21.785101911Z",
+    "severity": "INFO",
+    "labels": {
+      "build_tags": "p-run,r-buildpacks,b-universal_builder_20261118a_RC00,service_voicevisit-app"
+    },
+    "logName": "projects/build-with-gemini-516911/logs/cloudbuild",
+    "receiveTimestamp": "2026-12-06T11:53:22.619395522Z"
+  },
+  {
+    "textPayload": "f46558075c4a: Download complete",
+    "insertId": "436748a8-2c7b-4931-b6b2-8d27e3b42053-27",
+    "resource": {
+      "type": "build",
+      "labels": {
+        "build_id": "436748a8-2c7b-4931-b6b2-8d27e3b42053",
+        "project_id": "build-with-gemini-516911",
+        "build_trigger_id": ""
+      }
+    },
+    "timestamp": "2026-12-06T11:53:21.785116786Z",
+    "severity": "INFO",
+    "labels": {
+      "build_tags": "p-run,r-buildpacks,b-universal_builder_20261118a_RC00,service_voicevisit-app"
+    },
+    "logName": "projects/build-with-gemini-516911/logs/cloudbuild",
+    "receiveTimestamp": "2026-12-06T11:53:22.619395522Z"
+  },
+  {
+    "textPayload": "01bf35e32f5c: Download complete",
+    "insertId": "436748a8-2c7b-4931-b6b2-8d27e3b42053-28",
+    "resource": {
+      "type": "build",
+      "labels": {
+        "build_trigger_id": "",
+        "project_id": "build-with-gemini-516911",
+        "build_id": "436748a8-2c7b-4931-b6b2-8d27e3b42053"
+      }
+    },
+    "timestamp": "2026-12-06T11:53:21.785119014Z",
+    "severity": "INFO",
+    "labels": {
+      "build_tags": "p-run,r-buildpacks,b-universal_builder_20261118a_RC00,service_voicevisit-app"
+    },
+    "logName": "projects/build-with-gemini-516911/logs/cloudbuild",
+    "receiveTimestamp": "2026-12-06T11:53:22.619395522Z"
+  },
+  {
+    "textPayload": "cf61c145d95d: Verifying Checksum",
+    "insertId": "436748a8-2c7b-4931-b6b2-8d27e3b42053-29",
+    "resource": {
+      "type": "build",
+      "labels": {
+        "project_id": "build-with-gemini-516911",
+        "build_trigger_id": "",
+        "build_id": "436748a8-2c7b-4931-b6b2-8d27e3b42053"
+      }
+    },
+    "timestamp": "2026-12-06T11:53:21.800078693Z",
+    "severity": "INFO",
+    "labels": {
+      "build_tags": "p-run,r-buildpacks,b-universal_builder_20261118a_RC00,service_voicevisit-app"
+    },
+    "logName": "projects/build-with-gemini-516911/logs/cloudbuild",
+    "receiveTimestamp": "2026-12-06T11:53:22.619395522Z"
+  },
+  {
+    "textPayload": "cf61c145d95d: Download complete",
+    "insertId": "436748a8-2c7b-4931-b6b2-8d27e3b42053-30",
+    "resource": {
+      "type": "build",
+      "labels": {
+        "build_trigger_id": "",
+        "build_id": "436748a8-2c7b-4931-b6b2-8d27e3b42053",
+        "project_id": "build-with-gemini-516911"
+      }
+    },
+    "timestamp": "2026-12-06T11:53:21.800092156Z",
+    "severity": "INFO",
+    "labels": {
+      "build_tags": "p-run,r-buildpacks,b-universal_builder_20261118a_RC00,service_voicevisit-app"
+    },
+    "logName": "projects/build-with-gemini-516911/logs/cloudbuild",
+    "receiveTimestamp": "2026-12-06T11:53:22.619395522Z"
+  },
+  {
+    "textPayload": "4f4fb700ef54: Verifying Checksum",
+    "insertId": "436748a8-2c7b-4931-b6b2-8d27e3b42053-31",
+    "resource": {
+      "type": "build",
+      "labels": {
+        "project_id": "build-with-gemini-516911",
+        "build_id": "436748a8-2c7b-4931-b6b2-8d27e3b42053",
+        "build_trigger_id": ""
+      }
+    },
+    "timestamp": "2026-12-06T11:53:21.861505586Z",
+    "severity": "INFO",
+    "labels": {
+      "build_tags": "p-run,r-buildpacks,b-universal_builder_20261118a_RC00,service_voicevisit-app"
+    },
+    "logName": "projects/build-with-gemini-516911/logs/cloudbuild",
+    "receiveTimestamp": "2026-12-06T11:53:22.619395522Z"
+  },
+  {
+    "textPayload": "4f4fb700ef54: Download complete",
+    "insertId": "436748a8-2c7b-4931-b6b2-8d27e3b42053-32",
+    "resource": {
+      "type": "build",
+      "labels": {
+        "build_trigger_id": "",
+        "build_id": "436748a8-2c7b-4931-b6b2-8d27e3b42053",
+        "project_id": "build-with-gemini-516911"
+      }
+    },
+    "timestamp": "2026-12-06T11:53:21.861519315Z",
+    "severity": "INFO",
+    "labels": {
+      "build_tags": "p-run,r-buildpacks,b-universal_builder_20261118a_RC00,service_voicevisit-app"
+    },
+    "logName": "projects/build-with-gemini-516911/logs/cloudbuild",
+    "receiveTimestamp": "2026-12-06T11:53:22.619395522Z"
+  },
+  {
+    "textPayload": "50979f0f2b17: Verifying Checksum",
+    "insertId": "436748a8-2c7b-4931-b6b2-8d27e3b42053-33",
+    "resource": {
+      "type": "build",
+      "labels": {
+        "build_id": "436748a8-2c7b-4931-b6b2-8d27e3b42053",
+        "build_trigger_id": "",
+        "project_id": "build-with-gemini-516911"
+      }
+    },
+    "timestamp": "2026-12-06T11:53:21.872983582Z",
+    "severity": "INFO",
+    "labels": {
+      "build_tags": "p-run,r-buildpacks,b-universal_builder_20261118a_RC00,service_voicevisit-app"
+    },
+    "logName": "projects/build-with-gemini-516911/logs/cloudbuild",
+    "receiveTimestamp": "2026-12-06T11:53:22.619395522Z"
+  },
+  {
+    "textPayload": "50979f0f2b17: Download complete",
+    "insertId": "436748a8-2c7b-4931-b6b2-8d27e3b42053-34",
+    "resource": {
+      "type": "build",
+      "labels": {
+        "build_trigger_id": "",
+        "build_id": "436748a8-2c7b-4931-b6b2-8d27e3b42053",
+        "project_id": "build-with-gemini-516911"
+      }
+    },
+    "timestamp": "2026-12-06T11:53:21.872998765Z",
+    "severity": "INFO",
+    "labels": {
+      "build_tags": "p-run,r-buildpacks,b-universal_builder_20261118a_RC00,service_voicevisit-app"
+    },
+    "logName": "projects/build-with-gemini-516911/logs/cloudbuild",
+    "receiveTimestamp": "2026-12-06T11:53:22.619395522Z"
+  },
+  {
+    "textPayload": "bed641ae2b72: Download complete",
+    "insertId": "436748a8-2c7b-4931-b6b2-8d27e3b42053-35",
+    "resource": {
+      "type": "build",
+      "labels": {
+        "build_trigger_id": "",
+        "build_id": "436748a8-2c7b-4931-b6b2-8d27e3b42053",
+        "project_id": "build-with-gemini-516911"
+      }
+    },
+    "timestamp": "2026-12-06T11:53:21.912996464Z",
+    "severity": "INFO",
+    "labels": {
+      "build_tags": "p-run,r-buildpacks,b-universal_builder_20261118a_RC00,service_voicevisit-app"
+    },
+    "logName": "projects/build-with-gemini-516911/logs/cloudbuild",
+    "receiveTimestamp": "2026-12-06T11:53:22.619395522Z"
+  },
+  {
+    "textPayload": "bed641ae2b72: Pull complete",
+    "insertId": "436748a8-2c7b-4931-b6b2-8d27e3b42053-36",
+    "resource": {
+      "type": "build",
+      "labels": {
+        "project_id": "build-with-gemini-516911",
+        "build_trigger_id": "",
+        "build_id": "436748a8-2c7b-4931-b6b2-8d27e3b42053"
+      }
+    },
+    "timestamp": "2026-12-06T11:53:22.849973655Z",
+    "severity": "INFO",
+    "labels": {
+      "build_tags": "p-run,r-buildpacks,b-universal_builder_20261118a_RC00,service_voicevisit-app"
+    },
+    "logName": "projects/build-with-gemini-516911/logs/cloudbuild",
+    "receiveTimestamp": "2026-12-06T11:53:23.623205993Z"
+  },
+  {
+    "textPayload": "f46558075c4a: Pull complete",
+    "insertId": "436748a8-2c7b-4931-b6b2-8d27e3b42053-37",
+    "resource": {
+      "type": "build",
+      "labels": {
+        "project_id": "build-with-gemini-516911",
+        "build_id": "436748a8-2c7b-4931-b6b2-8d27e3b42053",
+        "build_trigger_id": ""
+      }
+    },
+    "timestamp": "2026-12-06T11:53:23.195449169Z",
+    "severity": "INFO",
+    "labels": {
+      "build_tags": "p-run,r-buildpacks,b-universal_builder_20261118a_RC00,service_voicevisit-app"
+    },
+    "logName": "projects/build-with-gemini-516911/logs/cloudbuild",
+    "receiveTimestamp": "2026-12-06T11:53:23.623205993Z"
+  },
+  {
+    "textPayload": "fe0a88c014e5: Pull complete",
+    "insertId": "436748a8-2c7b-4931-b6b2-8d27e3b42053-38",
+    "resource": {
+      "type": "build",
+      "labels": {
+        "project_id": "build-with-gemini-516911",
+        "build_trigger_id": "",
+        "build_id": "436748a8-2c7b-4931-b6b2-8d27e3b42053"
+      }
+    },
+    "timestamp": "2026-12-06T11:53:23.283031851Z",
+    "severity": "INFO",
+    "labels": {
+      "build_tags": "p-run,r-buildpacks,b-universal_builder_20261118a_RC00,service_voicevisit-app"
+    },
+    "logName": "projects/build-with-gemini-516911/logs/cloudbuild",
+    "receiveTimestamp": "2026-12-06T11:53:23.623205993Z"
+  },
+  {
+    "textPayload": "50979f0f2b17: Pull complete",
+    "insertId": "436748a8-2c7b-4931-b6b2-8d27e3b42053-39",
+    "resource": {
+      "type": "build",
+      "labels": {
+        "project_id": "build-with-gemini-516911",
+        "build_trigger_id": "",
+        "build_id": "436748a8-2c7b-4931-b6b2-8d27e3b42053"
+      }
+    },
+    "timestamp": "2026-12-06T11:53:23.800849498Z",
+    "severity": "INFO",
+    "labels": {
+      "build_tags": "p-run,r-buildpacks,b-universal_builder_20261118a_RC00,service_voicevisit-app"
+    },
+    "logName": "projects/build-with-gemini-516911/logs/cloudbuild",
+    "receiveTimestamp": "2026-12-06T11:53:24.630369468Z"
+  },
+  {
+    "textPayload": "020224c53444: Pull complete",
+    "insertId": "436748a8-2c7b-4931-b6b2-8d27e3b42053-40",
+    "resource": {
+      "type": "build",
+      "labels": {
+        "build_id": "436748a8-2c7b-4931-b6b2-8d27e3b42053",
+        "project_id": "build-with-gemini-516911",
+        "build_trigger_id": ""
+      }
+    },
+    "timestamp": "2026-12-06T11:53:23.970173748Z",
+    "severity": "INFO",
+    "labels": {
+      "build_tags": "p-run,r-buildpacks,b-universal_builder_20261118a_RC00,service_voicevisit-app"
+    },
+    "logName": "projects/build-with-gemini-516911/logs/cloudbuild",
+    "receiveTimestamp": "2026-12-06T11:53:24.630369468Z"
+  },
+  {
+    "textPayload": "b9e3a2d262db: Pull complete",
+    "insertId": "436748a8-2c7b-4931-b6b2-8d27e3b42053-41",
+    "resource": {
+      "type": "build",
+      "labels": {
+        "project_id": "build-with-gemini-516911",
+        "build_id": "436748a8-2c7b-4931-b6b2-8d27e3b42053",
+        "build_trigger_id": ""
+      }
+    },
+    "timestamp": "2026-12-06T11:53:24.060060275Z",
+    "severity": "INFO",
+    "labels": {
+      "build_tags": "p-run,r-buildpacks,b-universal_builder_20261118a_RC00,service_voicevisit-app"
+    },
+    "logName": "projects/build-with-gemini-516911/logs/cloudbuild",
+    "receiveTimestamp": "2026-12-06T11:53:24.630369468Z"
+  },
+  {
+    "textPayload": "cf61c145d95d: Pull complete",
+    "insertId": "436748a8-2c7b-4931-b6b2-8d27e3b42053-42",
+    "resource": {
+      "type": "build",
+      "labels": {
+        "build_trigger_id": "",
+        "build_id": "436748a8-2c7b-4931-b6b2-8d27e3b42053",
+        "project_id": "build-with-gemini-516911"
+      }
+    },
+    "timestamp": "2026-12-06T11:53:24.151658118Z",
+    "severity": "INFO",
+    "labels": {
+      "build_tags": "p-run,r-buildpacks,b-universal_builder_20261118a_RC00,service_voicevisit-app"
+    },
+    "logName": "projects/build-with-gemini-516911/logs/cloudbuild",
+    "receiveTimestamp": "2026-12-06T11:53:24.630369468Z"
+  },
+  {
+    "textPayload": "01bf35e32f5c: Pull complete",
+    "insertId": "436748a8-2c7b-4931-b6b2-8d27e3b42053-43",
+    "resource": {
+      "type": "build",
+      "labels": {
+        "build_trigger_id": "",
+        "build_id": "436748a8-2c7b-4931-b6b2-8d27e3b42053",
+        "project_id": "build-with-gemini-516911"
+      }
+    },
+    "timestamp": "2026-12-06T11:53:24.244437008Z",
+    "severity": "INFO",
+    "labels": {
+      "build_tags": "p-run,r-buildpacks,b-universal_builder_20261118a_RC00,service_voicevisit-app"
+    },
+    "logName": "projects/build-with-gemini-516911/logs/cloudbuild",
+    "receiveTimestamp": "2026-12-06T11:53:24.630369468Z"
+  },
+  {
+    "textPayload": "4f4fb700ef54: Pull complete",
+    "insertId": "436748a8-2c7b-4931-b6b2-8d27e3b42053-44",
+    "resource": {
+      "type": "build",
+      "labels": {
+        "build_trigger_id": "",
+        "project_id": "build-with-gemini-516911",
+        "build_id": "436748a8-2c7b-4931-b6b2-8d27e3b42053"
+      }
+    },
+    "timestamp": "2026-12-06T11:53:24.334021747Z",
+    "severity": "INFO",
+    "labels": {
+      "build_tags": "p-run,r-buildpacks,b-universal_builder_20261118a_RC00,service_voicevisit-app"
+    },
+    "logName": "projects/build-with-gemini-516911/logs/cloudbuild",
+    "receiveTimestamp": "2026-12-06T11:53:24.630369468Z"
+  },
+  {
+    "textPayload": "Digest: sha256:0b2f3fcd8108f1a3a5f5d6bbf7fa49fbf139e35da937ad1827c7e91eb91673f3",
+    "insertId": "436748a8-2c7b-4931-b6b2-8d27e3b42053-45",
+    "resource": {
+      "type": "build",
+      "labels": {
+        "build_id": "436748a8-2c7b-4931-b6b2-8d27e3b42053",
+        "build_trigger_id": "",
+        "project_id": "build-with-gemini-516911"
+      }
+    },
+    "timestamp": "2026-12-06T11:53:24.352112100Z",
+    "severity": "INFO",
+    "labels": {
+      "build_tags": "p-run,r-buildpacks,b-universal_builder_20261118a_RC00,service_voicevisit-app"
+    },
+    "logName": "projects/build-with-gemini-516911/logs/cloudbuild",
+    "receiveTimestamp": "2026-12-06T11:53:24.630369468Z"
+  },
+  {
+    "textPayload": "Status: Downloaded newer image for asia-southeast1-docker.pkg.dev/serverless-runtimes/google-24-full/builder/universal:universal_builder_20261118a_RC00",
+    "insertId": "436748a8-2c7b-4931-b6b2-8d27e3b42053-46",
+    "resource": {
+      "type": "build",
+      "labels": {
+        "build_trigger_id": "",
+        "build_id": "436748a8-2c7b-4931-b6b2-8d27e3b42053",
+        "project_id": "build-with-gemini-516911"
+      }
+    },
+    "timestamp": "2026-12-06T11:53:24.361461092Z",
+    "severity": "INFO",
+    "labels": {
+      "build_tags": "p-run,r-buildpacks,b-universal_builder_20261118a_RC00,service_voicevisit-app"
+    },
+    "logName": "projects/build-with-gemini-516911/logs/cloudbuild",
+    "receiveTimestamp": "2026-12-06T11:53:24.630369468Z"
+  },
+  {
+    "textPayload": "asia-southeast1-docker.pkg.dev/serverless-runtimes/google-24-full/builder/universal:universal_builder_20261118a_RC00",
+    "insertId": "436748a8-2c7b-4931-b6b2-8d27e3b42053-47",
+    "resource": {
+      "type": "build",
+      "labels": {
+        "build_trigger_id": "",
+        "project_id": "build-with-gemini-516911",
+        "build_id": "436748a8-2c7b-4931-b6b2-8d27e3b42053"
+      }
+    },
+    "timestamp": "2026-12-06T11:53:24.368058868Z",
+    "severity": "INFO",
+    "labels": {
+      "build_tags": "p-run,r-buildpacks,b-universal_builder_20261118a_RC00,service_voicevisit-app"
+    },
+    "logName": "projects/build-with-gemini-516911/logs/cloudbuild",
+    "receiveTimestamp": "2026-12-06T11:53:24.630369468Z"
+  },
+  {
+    "textPayload": "Fetching archive gs://run-sources-build-with-gemini-516911-asia-southeast1/services/voicevisit-app/1796556835.125736-60000ffc194b45f78f7cb8c25885d39d.zip.",
+    "insertId": "436748a8-2c7b-4931-b6b2-8d27e3b42053-48",
+    "resource": {
+      "type": "build",
+      "labels": {
+        "build_id": "436748a8-2c7b-4931-b6b2-8d27e3b42053",
+        "build_trigger_id": "",
+        "project_id": "build-with-gemini-516911"
+      }
+    },
+    "timestamp": "2026-12-06T11:53:25.682188559Z",
+    "severity": "INFO",
+    "labels": {
+      "build_tags": "p-run,r-buildpacks,b-universal_builder_20261118a_RC00,service_voicevisit-app"
+    },
+    "logName": "projects/build-with-gemini-516911/logs/cloudbuild",
+    "receiveTimestamp": "2026-12-06T11:53:26.620947758Z"
+  },
+  {
+    "textPayload": "******************************************************",
+    "insertId": "436748a8-2c7b-4931-b6b2-8d27e3b42053-49",
+    "resource": {
+      "type": "build",
+      "labels": {
+        "build_trigger_id": "",
+        "build_id": "436748a8-2c7b-4931-b6b2-8d27e3b42053",
+        "project_id": "build-with-gemini-516911"
+      }
+    },
+    "timestamp": "2026-12-06T11:54:10.385424071Z",
+    "severity": "INFO",
+    "labels": {
+      "build_tags": "p-run,r-buildpacks,b-universal_builder_20261118a_RC00,service_voicevisit-app"
+    },
+    "logName": "projects/build-with-gemini-516911/logs/cloudbuild",
+    "receiveTimestamp": "2026-12-06T11:54:10.618651389Z"
+  },
+  {
+    "textPayload": "Status:                      SUCCESS",
+    "insertId": "436748a8-2c7b-4931-b6b2-8d27e3b42053-50",
+    "resource": {
+      "type": "build",
+      "labels": {
+        "build_trigger_id": "",
+        "build_id": "436748a8-2c7b-4931-b6b2-8d27e3b42053",
+        "project_id": "build-with-gemini-516911"
+      }
+    },
+    "timestamp": "2026-12-06T11:54:10.385434364Z",
+    "severity": "INFO",
+    "labels": {
+      "build_tags": "p-run,r-buildpacks,b-universal_builder_20261118a_RC00,service_voicevisit-app"
+    },
+    "logName": "projects/build-with-gemini-516911/logs/cloudbuild",
+    "receiveTimestamp": "2026-12-06T11:54:10.618651389Z"
+  },
+  {
+    "textPayload": "Started:                     2026-12-06T11:53:25Z",
+    "insertId": "436748a8-2c7b-4931-b6b2-8d27e3b42053-51",
+    "resource": {
+      "type": "build",
+      "labels": {
+        "project_id": "build-with-gemini-516911",
+        "build_id": "436748a8-2c7b-4931-b6b2-8d27e3b42053",
+        "build_trigger_id": ""
+      }
+    },
+    "timestamp": "2026-12-06T11:54:10.385435706Z",
+    "severity": "INFO",
+    "labels": {
+      "build_tags": "p-run,r-buildpacks,b-universal_builder_20261118a_RC00,service_voicevisit-app"
+    },
+    "logName": "projects/build-with-gemini-516911/logs/cloudbuild",
+    "receiveTimestamp": "2026-12-06T11:54:10.618651389Z"
+  },
+  {
+    "textPayload": "Completed:                   2026-12-06T11:54:10Z",
+    "insertId": "436748a8-2c7b-4931-b6b2-8d27e3b42053-52",
+    "resource": {
+      "type": "build",
+      "labels": {
+        "project_id": "build-with-gemini-516911",
+        "build_trigger_id": "",
+        "build_id": "436748a8-2c7b-4931-b6b2-8d27e3b42053"
+      }
+    },
+    "timestamp": "2026-12-06T11:54:10.385436263Z",
+    "severity": "INFO",
+    "labels": {
+      "build_tags": "p-run,r-buildpacks,b-universal_builder_20261118a_RC00,service_voicevisit-app"
+    },
+    "logName": "projects/build-with-gemini-516911/logs/cloudbuild",
+    "receiveTimestamp": "2026-12-06T11:54:10.618651389Z"
+  },
+  {
+    "textPayload": "Total files:        79881",
+    "insertId": "436748a8-2c7b-4931-b6b2-8d27e3b42053-53",
+    "resource": {
+      "type": "build",
+      "labels": {
+        "project_id": "build-with-gemini-516911",
+        "build_id": "436748a8-2c7b-4931-b6b2-8d27e3b42053",
+        "build_trigger_id": ""
+      }
+    },
+    "timestamp": "2026-12-06T11:54:10.385437207Z",
+    "severity": "INFO",
+    "labels": {
+      "build_tags": "p-run,r-buildpacks,b-universal_builder_20261118a_RC00,service_voicevisit-app"
+    },
+    "logName": "projects/build-with-gemini-516911/logs/cloudbuild",
+    "receiveTimestamp": "2026-12-06T11:54:10.618651389Z"
+  },
+  {
+    "textPayload": "MiB downloaded:      1067.26 MiB",
+    "insertId": "436748a8-2c7b-4931-b6b2-8d27e3b42053-54",
+    "resource": {
+      "type": "build",
+      "labels": {
+        "project_id": "build-with-gemini-516911",
+        "build_id": "436748a8-2c7b-4931-b6b2-8d27e3b42053",
+        "build_trigger_id": ""
+      }
+    },
+    "timestamp": "2026-12-06T11:54:10.385437838Z",
+    "severity": "INFO",
+    "labels": {
+      "build_tags": "p-run,r-buildpacks,b-universal_builder_20261118a_RC00,service_voicevisit-app"
+    },
+    "logName": "projects/build-with-gemini-516911/logs/cloudbuild",
+    "receiveTimestamp": "2026-12-06T11:54:10.618651389Z"
+  },
+  {
+    "textPayload": "MiB/s throughput:     184.85 MiB/s",
+    "insertId": "436748a8-2c7b-4931-b6b2-8d27e3b42053-55",
+    "resource": {
+      "type": "build",
+      "labels": {
+        "build_trigger_id": "",
+        "build_id": "436748a8-2c7b-4931-b6b2-8d27e3b42053",
+        "project_id": "build-with-gemini-516911"
+      }
+    },
+    "timestamp": "2026-12-06T11:54:10.385438599Z",
+    "severity": "INFO",
+    "labels": {
+      "build_tags": "p-run,r-buildpacks,b-universal_builder_20261118a_RC00,service_voicevisit-app"
+    },
+    "logName": "projects/build-with-gemini-516911/logs/cloudbuild",
+    "receiveTimestamp": "2026-12-06T11:54:10.618651389Z"
+  },
+  {
+    "textPayload": "Time for zipfile:       5.77 s",
+    "insertId": "436748a8-2c7b-4931-b6b2-8d27e3b42053-56",
+    "resource": {
+      "type": "build",
+      "labels": {
+        "project_id": "build-with-gemini-516911",
+        "build_id": "436748a8-2c7b-4931-b6b2-8d27e3b42053",
+        "build_trigger_id": ""
+      }
+    },
+    "timestamp": "2026-12-06T11:54:10.385439265Z",
+    "severity": "INFO",
+    "labels": {
+      "build_tags": "p-run,r-buildpacks,b-universal_builder_20261118a_RC00,service_voicevisit-app"
+    },
+    "logName": "projects/build-with-gemini-516911/logs/cloudbuild",
+    "receiveTimestamp": "2026-12-06T11:54:10.618651389Z"
+  },
+  {
+    "textPayload": "Time to unzip:         38.75 s",
+    "insertId": "436748a8-2c7b-4931-b6b2-8d27e3b42053-57",
+    "resource": {
+      "type": "build",
+      "labels": {
+        "build_trigger_id": "",
+        "build_id": "436748a8-2c7b-4931-b6b2-8d27e3b42053",
+        "project_id": "build-with-gemini-516911"
+      }
+    },
+    "timestamp": "2026-12-06T11:54:10.385439766Z",
+    "severity": "INFO",
+    "labels": {
+      "build_tags": "p-run,r-buildpacks,b-universal_builder_20261118a_RC00,service_voicevisit-app"
+    },
+    "logName": "projects/build-with-gemini-516911/logs/cloudbuild",
+    "receiveTimestamp": "2026-12-06T11:54:10.618651389Z"
+  },
+  {
+    "textPayload": "Total time:            44.70 s",
+    "insertId": "436748a8-2c7b-4931-b6b2-8d27e3b42053-58",
+    "resource": {
+      "type": "build",
+      "labels": {
+        "build_id": "436748a8-2c7b-4931-b6b2-8d27e3b42053",
+        "project_id": "build-with-gemini-516911",
+        "build_trigger_id": ""
+      }
+    },
+    "timestamp": "2026-12-06T11:54:10.385440335Z",
+    "severity": "INFO",
+    "labels": {
+      "build_tags": "p-run,r-buildpacks,b-universal_builder_20261118a_RC00,service_voicevisit-app"
+    },
+    "logName": "projects/build-with-gemini-516911/logs/cloudbuild",
+    "receiveTimestamp": "2026-12-06T11:54:10.618651389Z"
+  },
+  {
+    "textPayload": "******************************************************",
+    "insertId": "436748a8-2c7b-4931-b6b2-8d27e3b42053-59",
+    "resource": {
+      "type": "build",
+      "labels": {
+        "build_id": "436748a8-2c7b-4931-b6b2-8d27e3b42053",
+        "project_id": "build-with-gemini-516911",
+        "build_trigger_id": ""
+      }
+    },
+    "timestamp": "2026-12-06T11:54:10.385441077Z",
+    "severity": "INFO",
+    "labels": {
+      "build_tags": "p-run,r-buildpacks,b-universal_builder_20261118a_RC00,service_voicevisit-app"
+    },
+    "logName": "projects/build-with-gemini-516911/logs/cloudbuild",
+    "receiveTimestamp": "2026-12-06T11:54:10.618651389Z"
+  },
+  {
+    "textPayload": "Preparing directory /layers",
+    "insertId": "436748a8-2c7b-4931-b6b2-8d27e3b42053-60",
+    "resource": {
+      "type": "build",
+      "labels": {
+        "build_trigger_id": "",
+        "build_id": "436748a8-2c7b-4931-b6b2-8d27e3b42053",
+        "project_id": "build-with-gemini-516911"
+      }
+    },
+    "timestamp": "2026-12-06T11:54:10.451842186Z",
+    "severity": "INFO",
+    "labels": {
+      "build_tags": "p-run,r-buildpacks,b-universal_builder_20261118a_RC00,service_voicevisit-app"
+    },
+    "logName": "projects/build-with-gemini-516911/logs/cloudbuild",
+    "receiveTimestamp": "2026-12-06T11:54:10.618651389Z"
+  },
+  {
+    "textPayload": "Preparing directory /workspace",
+    "insertId": "436748a8-2c7b-4931-b6b2-8d27e3b42053-61",
+    "resource": {
+      "type": "build",
+      "labels": {
+        "project_id": "build-with-gemini-516911",
+        "build_trigger_id": "",
+        "build_id": "436748a8-2c7b-4931-b6b2-8d27e3b42053"
+      }
+    },
+    "timestamp": "2026-12-06T11:54:10.452156054Z",
+    "severity": "INFO",
+    "labels": {
+      "build_tags": "p-run,r-buildpacks,b-universal_builder_20261118a_RC00,service_voicevisit-app"
+    },
+    "logName": "projects/build-with-gemini-516911/logs/cloudbuild",
+    "receiveTimestamp": "2026-12-06T11:54:10.618651389Z"
+  },
+  {
+    "textPayload": "Preparing directory /builder/home",
+    "insertId": "436748a8-2c7b-4931-b6b2-8d27e3b42053-62",
+    "resource": {
+      "type": "build",
+      "labels": {
+        "project_id": "build-with-gemini-516911",
+        "build_trigger_id": "",
+        "build_id": "436748a8-2c7b-4931-b6b2-8d27e3b42053"
+      }
+    },
+    "timestamp": "2026-12-06T11:54:12.445849669Z",
+    "severity": "INFO",
+    "labels": {
+      "build_tags": "p-run,r-buildpacks,b-universal_builder_20261118a_RC00,service_voicevisit-app"
+    },
+    "logName": "projects/build-with-gemini-516911/logs/cloudbuild",
+    "receiveTimestamp": "2026-12-06T11:54:12.615908911Z"
+  },
+  {
+    "textPayload": "Preparing directory /builder/outputs",
+    "insertId": "436748a8-2c7b-4931-b6b2-8d27e3b42053-63",
+    "resource": {
+      "type": "build",
+      "labels": {
+        "project_id": "build-with-gemini-516911",
+        "build_id": "436748a8-2c7b-4931-b6b2-8d27e3b42053",
+        "build_trigger_id": ""
+      }
+    },
+    "timestamp": "2026-12-06T11:54:12.446207907Z",
+    "severity": "INFO",
+    "labels": {
+      "build_tags": "p-run,r-buildpacks,b-universal_builder_20261118a_RC00,service_voicevisit-app"
+    },
+    "logName": "projects/build-with-gemini-516911/logs/cloudbuild",
+    "receiveTimestamp": "2026-12-06T11:54:12.615908911Z"
+  },
+  {
+    "textPayload": "Preparing directory /platform/env",
+    "insertId": "436748a8-2c7b-4931-b6b2-8d27e3b42053-64",
+    "resource": {
+      "type": "build",
+      "labels": {
+        "build_trigger_id": "",
+        "build_id": "436748a8-2c7b-4931-b6b2-8d27e3b42053",
+        "project_id": "build-with-gemini-516911"
+      }
+    },
+    "timestamp": "2026-12-06T11:54:12.446211552Z",
+    "severity": "INFO",
+    "labels": {
+      "build_tags": "p-run,r-buildpacks,b-universal_builder_20261118a_RC00,service_voicevisit-app"
+    },
+    "logName": "projects/build-with-gemini-516911/logs/cloudbuild",
+    "receiveTimestamp": "2026-12-06T11:54:12.615908911Z"
+  },
+  {
+    "textPayload": "Passing build environment variable BUILDER_OUTPUT to buildpacks",
+    "insertId": "436748a8-2c7b-4931-b6b2-8d27e3b42053-65",
+    "resource": {
+      "type": "build",
+      "labels": {
+        "project_id": "build-with-gemini-516911",
+        "build_trigger_id": "",
+        "build_id": "436748a8-2c7b-4931-b6b2-8d27e3b42053"
+      }
+    },
+    "timestamp": "2026-12-06T11:54:12.447468987Z",
+    "severity": "INFO",
+    "labels": {
+      "build_tags": "p-run,r-buildpacks,b-universal_builder_20261118a_RC00,service_voicevisit-app"
+    },
+    "logName": "projects/build-with-gemini-516911/logs/cloudbuild",
+    "receiveTimestamp": "2026-12-06T11:54:12.615908911Z"
+  },
+  {
+    "textPayload": "Passing build environment variable GOOGLE_LABEL_BUILDER_VERSION to buildpacks",
+    "insertId": "436748a8-2c7b-4931-b6b2-8d27e3b42053-66",
+    "resource": {
+      "type": "build",
+      "labels": {
+        "project_id": "build-with-gemini-516911",
+        "build_trigger_id": "",
+        "build_id": "436748a8-2c7b-4931-b6b2-8d27e3b42053"
+      }
+    },
+    "timestamp": "2026-12-06T11:54:12.447486280Z",
+    "severity": "INFO",
+    "labels": {
+      "build_tags": "p-run,r-buildpacks,b-universal_builder_20261118a_RC00,service_voicevisit-app"
+    },
+    "logName": "projects/build-with-gemini-516911/logs/cloudbuild",
+    "receiveTimestamp": "2026-12-06T11:54:12.615908911Z"
+  },
+  {
+    "textPayload": "Passing build environment variable GOOGLE_LABEL_BUILDER_IMAGE to buildpacks",
+    "insertId": "436748a8-2c7b-4931-b6b2-8d27e3b42053-67",
+    "resource": {
+      "type": "build",
+      "labels": {
+        "project_id": "build-with-gemini-516911",
+        "build_trigger_id": "",
+        "build_id": "436748a8-2c7b-4931-b6b2-8d27e3b42053"
+      }
+    },
+    "timestamp": "2026-12-06T11:54:12.447487215Z",
+    "severity": "INFO",
+    "labels": {
+      "build_tags": "p-run,r-buildpacks,b-universal_builder_20261118a_RC00,service_voicevisit-app"
+    },
+    "logName": "projects/build-with-gemini-516911/logs/cloudbuild",
+    "receiveTimestamp": "2026-12-06T11:54:12.615908911Z"
+  },
+  {
+    "textPayload": "Passing build environment variable GOOGLE_LABEL_RUN_IMAGE to buildpacks",
+    "insertId": "436748a8-2c7b-4931-b6b2-8d27e3b42053-68",
+    "resource": {
+      "type": "build",
+      "labels": {
+        "project_id": "build-with-gemini-516911",
+        "build_trigger_id": "",
+        "build_id": "436748a8-2c7b-4931-b6b2-8d27e3b42053"
+      }
+    },
+    "timestamp": "2026-12-06T11:54:12.447489084Z",
+    "severity": "INFO",
+    "labels": {
+      "build_tags": "p-run,r-buildpacks,b-universal_builder_20261118a_RC00,service_voicevisit-app"
+    },
+    "logName": "projects/build-with-gemini-516911/logs/cloudbuild",
+    "receiveTimestamp": "2026-12-06T11:54:12.615908911Z"
+  },
+  {
+    "textPayload": "Passing build environment variable GOOGLE_LABEL_SOURCE to buildpacks",
+    "insertId": "436748a8-2c7b-4931-b6b2-8d27e3b42053-69",
+    "resource": {
+      "type": "build",
+      "labels": {
+        "build_id": "436748a8-2c7b-4931-b6b2-8d27e3b42053",
+        "project_id": "build-with-gemini-516911",
+        "build_trigger_id": ""
+      }
+    },
+    "timestamp": "2026-12-06T11:54:12.447489611Z",
+    "severity": "INFO",
+    "labels": {
+      "build_tags": "p-run,r-buildpacks,b-universal_builder_20261118a_RC00,service_voicevisit-app"
+    },
+    "logName": "projects/build-with-gemini-516911/logs/cloudbuild",
+    "receiveTimestamp": "2026-12-06T11:54:12.615908911Z"
+  },
+  {
+    "textPayload": "Passing build environment variable GOOGLE_USE_SERVERLESS_RUNTIMES_TARBALLS to buildpacks",
+    "insertId": "436748a8-2c7b-4931-b6b2-8d27e3b42053-70",
+    "resource": {
+      "type": "build",
+      "labels": {
+        "build_trigger_id": "",
+        "build_id": "436748a8-2c7b-4931-b6b2-8d27e3b42053",
+        "project_id": "build-with-gemini-516911"
+      }
+    },
+    "timestamp": "2026-12-06T11:54:12.447492189Z",
+    "severity": "INFO",
+    "labels": {
+      "build_tags": "p-run,r-buildpacks,b-universal_builder_20261118a_RC00,service_voicevisit-app"
+    },
+    "logName": "projects/build-with-gemini-516911/logs/cloudbuild",
+    "receiveTimestamp": "2026-12-06T11:54:12.615908911Z"
+  },
+  {
+    "textPayload": "Passing build environment variable X_GOOGLE_USE_ZSTD_FOR_EXTRACTION to buildpacks",
+    "insertId": "436748a8-2c7b-4931-b6b2-8d27e3b42053-71",
+    "resource": {
+      "type": "build",
+      "labels": {
+        "project_id": "build-with-gemini-516911",
+        "build_trigger_id": "",
+        "build_id": "436748a8-2c7b-4931-b6b2-8d27e3b42053"
+      }
+    },
+    "timestamp": "2026-12-06T11:54:12.447492841Z",
+    "severity": "INFO",
+    "labels": {
+      "build_tags": "p-run,r-buildpacks,b-universal_builder_20261118a_RC00,service_voicevisit-app"
+    },
+    "logName": "projects/build-with-gemini-516911/logs/cloudbuild",
+    "receiveTimestamp": "2026-12-06T11:54:12.615908911Z"
+  },
+  {
+    "textPayload": "Passing build environment variable GOOGLE_RUNTIME_IMAGE_REGION to buildpacks",
+    "insertId": "436748a8-2c7b-4931-b6b2-8d27e3b42053-72",
+    "resource": {
+      "type": "build",
+      "labels": {
+        "build_id": "436748a8-2c7b-4931-b6b2-8d27e3b42053",
+        "project_id": "build-with-gemini-516911",
+        "build_trigger_id": ""
+      }
+    },
+    "timestamp": "2026-12-06T11:54:12.447494218Z",
+    "severity": "INFO",
+    "labels": {
+      "build_tags": "p-run,r-buildpacks,b-universal_builder_20261118a_RC00,service_voicevisit-app"
+    },
+    "logName": "projects/build-with-gemini-516911/logs/cloudbuild",
+    "receiveTimestamp": "2026-12-06T11:54:12.615908911Z"
+  },
+  {
+    "textPayload": "Passing build environment variable GOOGLE_BUILD_ENV to buildpacks",
+    "insertId": "436748a8-2c7b-4931-b6b2-8d27e3b42053-73",
+    "resource": {
+      "type": "build",
+      "labels": {
+        "build_trigger_id": "",
+        "build_id": "436748a8-2c7b-4931-b6b2-8d27e3b42053",
+        "project_id": "build-with-gemini-516911"
+      }
+    },
+    "timestamp": "2026-12-06T11:54:12.447494753Z",
+    "severity": "INFO",
+    "labels": {
+      "build_tags": "p-run,r-buildpacks,b-universal_builder_20261118a_RC00,service_voicevisit-app"
+    },
+    "logName": "projects/build-with-gemini-516911/logs/cloudbuild",
+    "receiveTimestamp": "2026-12-06T11:54:12.615908911Z"
+  },
+  {
+    "textPayload": "Passing build environment variable GOOGLE_BUILD_UNIVERSE to buildpacks",
+    "insertId": "436748a8-2c7b-4931-b6b2-8d27e3b42053-74",
+    "resource": {
+      "type": "build",
+      "labels": {
+        "build_id": "436748a8-2c7b-4931-b6b2-8d27e3b42053",
+        "project_id": "build-with-gemini-516911",
+        "build_trigger_id": ""
+      }
+    },
+    "timestamp": "2026-12-06T11:54:12.447496155Z",
+    "severity": "INFO",
+    "labels": {
+      "build_tags": "p-run,r-buildpacks,b-universal_builder_20261118a_RC00,service_voicevisit-app"
+    },
+    "logName": "projects/build-with-gemini-516911/logs/cloudbuild",
+    "receiveTimestamp": "2026-12-06T11:54:12.615908911Z"
+  },
+  {
+    "textPayload": "Passing build environment variable GOOGLE_TPC_TARBALL_PROJECT to buildpacks",
+    "insertId": "436748a8-2c7b-4931-b6b2-8d27e3b42053-75",
+    "resource": {
+      "type": "build",
+      "labels": {
+        "build_id": "436748a8-2c7b-4931-b6b2-8d27e3b42053",
+        "project_id": "build-with-gemini-516911",
+        "build_trigger_id": ""
+      }
+    },
+    "timestamp": "2026-12-06T11:54:12.447496829Z",
+    "severity": "INFO",
+    "labels": {
+      "build_tags": "p-run,r-buildpacks,b-universal_builder_20261118a_RC00,service_voicevisit-app"
+    },
+    "logName": "projects/build-with-gemini-516911/logs/cloudbuild",
+    "receiveTimestamp": "2026-12-06T11:54:12.615908911Z"
+  },
+  {
+    "textPayload": "Passing build environment variable GOOGLE_TPC_HOSTNAME to buildpacks",
+    "insertId": "436748a8-2c7b-4931-b6b2-8d27e3b42053-76",
+    "resource": {
+      "type": "build",
+      "labels": {
+        "project_id": "build-with-gemini-516911",
+        "build_trigger_id": "",
+        "build_id": "436748a8-2c7b-4931-b6b2-8d27e3b42053"
+      }
+    },
+    "timestamp": "2026-12-06T11:54:12.447498382Z",
+    "severity": "INFO",
+    "labels": {
+      "build_tags": "p-run,r-buildpacks,b-universal_builder_20261118a_RC00,service_voicevisit-app"
+    },
+    "logName": "projects/build-with-gemini-516911/logs/cloudbuild",
+    "receiveTimestamp": "2026-12-06T11:54:12.615908911Z"
+  },
+  {
+    "textPayload": "Passing build environment variable X_GOOGLE_SET_NODE_HEAP_SIZE to buildpacks",
+    "insertId": "436748a8-2c7b-4931-b6b2-8d27e3b42053-77",
+    "resource": {
+      "type": "build",
+      "labels": {
+        "build_id": "436748a8-2c7b-4931-b6b2-8d27e3b42053",
+        "build_trigger_id": "",
+        "project_id": "build-with-gemini-516911"
+      }
+    },
+    "timestamp": "2026-12-06T11:54:12.447498979Z",
+    "severity": "INFO",
+    "labels": {
+      "build_tags": "p-run,r-buildpacks,b-universal_builder_20261118a_RC00,service_voicevisit-app"
+    },
+    "logName": "projects/build-with-gemini-516911/logs/cloudbuild",
+    "receiveTimestamp": "2026-12-06T11:54:12.615908911Z"
+  },
+  {
+    "textPayload": "Passing build environment variable GOOGLE_LABEL_BUILD_ID to buildpacks",
+    "insertId": "436748a8-2c7b-4931-b6b2-8d27e3b42053-78",
+    "resource": {
+      "type": "build",
+      "labels": {
+        "build_trigger_id": "",
+        "build_id": "436748a8-2c7b-4931-b6b2-8d27e3b42053",
+        "project_id": "build-with-gemini-516911"
+      }
+    },
+    "timestamp": "2026-12-06T11:54:12.447499591Z",
+    "severity": "INFO",
+    "labels": {
+      "build_tags": "p-run,r-buildpacks,b-universal_builder_20261118a_RC00,service_voicevisit-app"
+    },
+    "logName": "projects/build-with-gemini-516911/logs/cloudbuild",
+    "receiveTimestamp": "2026-12-06T11:54:12.615908911Z"
+  },
+  {
+    "textPayload": "Passing build environment variable GOOGLE_LABEL_BASE_IMAGE to buildpacks",
+    "insertId": "436748a8-2c7b-4931-b6b2-8d27e3b42053-79",
+    "resource": {
+      "type": "build",
+      "labels": {
+        "project_id": "build-with-gemini-516911",
+        "build_trigger_id": "",
+        "build_id": "436748a8-2c7b-4931-b6b2-8d27e3b42053"
+      }
+    },
+    "timestamp": "2026-12-06T11:54:12.447501089Z",
+    "severity": "INFO",
+    "labels": {
+      "build_tags": "p-run,r-buildpacks,b-universal_builder_20261118a_RC00,service_voicevisit-app"
+    },
+    "logName": "projects/build-with-gemini-516911/logs/cloudbuild",
+    "receiveTimestamp": "2026-12-06T11:54:12.615908911Z"
+  },
+  {
+    "textPayload": "=== Running analyzer ===",
+    "insertId": "436748a8-2c7b-4931-b6b2-8d27e3b42053-80",
+    "resource": {
+      "type": "build",
+      "labels": {
+        "build_trigger_id": "",
+        "build_id": "436748a8-2c7b-4931-b6b2-8d27e3b42053",
+        "project_id": "build-with-gemini-516911"
+      }
+    },
+    "timestamp": "2026-12-06T11:54:12.513413948Z",
+    "severity": "INFO",
+    "labels": {
+      "build_tags": "p-run,r-buildpacks,b-universal_builder_20261118a_RC00,service_voicevisit-app"
+    },
+    "logName": "projects/build-with-gemini-516911/logs/cloudbuild",
+    "receiveTimestamp": "2026-12-06T11:54:12.615908911Z"
+  },
+  {
+    "textPayload": "Image with name \"asia-southeast1-docker.pkg.dev/build-with-gemini-516911/cloud-run-source-deploy/voicevisit-app:latest\" not found",
+    "insertId": "436748a8-2c7b-4931-b6b2-8d27e3b42053-81",
+    "resource": {
+      "type": "build",
+      "labels": {
+        "build_id": "436748a8-2c7b-4931-b6b2-8d27e3b42053",
+        "build_trigger_id": "",
+        "project_id": "build-with-gemini-516911"
+      }
+    },
+    "timestamp": "2026-12-06T11:54:13.488976782Z",
+    "severity": "INFO",
+    "labels": {
+      "build_tags": "p-run,r-buildpacks,b-universal_builder_20261118a_RC00,service_voicevisit-app"
+    },
+    "logName": "projects/build-with-gemini-516911/logs/cloudbuild",
+    "receiveTimestamp": "2026-12-06T11:54:13.616955268Z"
+  },
+  {
+    "textPayload": "=== Running detector ===",
+    "insertId": "436748a8-2c7b-4931-b6b2-8d27e3b42053-82",
+    "resource": {
+      "type": "build",
+      "labels": {
+        "build_trigger_id": "",
+        "build_id": "436748a8-2c7b-4931-b6b2-8d27e3b42053",
+        "project_id": "build-with-gemini-516911"
+      }
+    },
+    "timestamp": "2026-12-06T11:54:13.797999139Z",
+    "severity": "INFO",
+    "labels": {
+      "build_tags": "p-run,r-buildpacks,b-universal_builder_20261118a_RC00,service_voicevisit-app"
+    },
+    "logName": "projects/build-with-gemini-516911/logs/cloudbuild",
+    "receiveTimestamp": "2026-12-06T11:54:14.612666731Z"
+  },
+  {
+    "textPayload": "target distro name/version labels not found, reading /etc/os-release file",
+    "insertId": "436748a8-2c7b-4931-b6b2-8d27e3b42053-83",
+    "resource": {
+      "type": "build",
+      "labels": {
+        "build_id": "436748a8-2c7b-4931-b6b2-8d27e3b42053",
+        "build_trigger_id": "",
+        "project_id": "build-with-gemini-516911"
+      }
+    },
+    "timestamp": "2026-12-06T11:54:13.857298698Z",
+    "severity": "INFO",
+    "labels": {
+      "build_tags": "p-run,r-buildpacks,b-universal_builder_20261118a_RC00,service_voicevisit-app"
+    },
+    "logName": "projects/build-with-gemini-516911/logs/cloudbuild",
+    "receiveTimestamp": "2026-12-06T11:54:14.612666731Z"
+  },
+  {
+    "textPayload": "6 of 7 buildpacks participating",
+    "insertId": "436748a8-2c7b-4931-b6b2-8d27e3b42053-84",
+    "resource": {
+      "type": "build",
+      "labels": {
+        "build_id": "436748a8-2c7b-4931-b6b2-8d27e3b42053",
+        "build_trigger_id": "",
+        "project_id": "build-with-gemini-516911"
+      }
+    },
+    "timestamp": "2026-12-06T11:54:19.725855882Z",
+    "severity": "INFO",
+    "labels": {
+      "build_tags": "p-run,r-buildpacks,b-universal_builder_20261118a_RC00,service_voicevisit-app"
+    },
+    "logName": "projects/build-with-gemini-516911/logs/cloudbuild",
+    "receiveTimestamp": "2026-12-06T11:54:20.600765190Z"
+  },
+  {
+    "textPayload": "google.python.runtime            0.9.1",
+    "insertId": "436748a8-2c7b-4931-b6b2-8d27e3b42053-85",
+    "resource": {
+      "type": "build",
+      "labels": {
+        "build_id": "436748a8-2c7b-4931-b6b2-8d27e3b42053",
+        "build_trigger_id": "",
+        "project_id": "build-with-gemini-516911"
+      }
+    },
+    "timestamp": "2026-12-06T11:54:19.725872717Z",
+    "severity": "INFO",
+    "labels": {
+      "build_tags": "p-run,r-buildpacks,b-universal_builder_20261118a_RC00,service_voicevisit-app"
+    },
+    "logName": "projects/build-with-gemini-516911/logs/cloudbuild",
+    "receiveTimestamp": "2026-12-06T11:54:20.600765190Z"
+  },
+  {
+    "textPayload": "google.python.webserver          0.9.1",
+    "insertId": "436748a8-2c7b-4931-b6b2-8d27e3b42053-86",
+    "resource": {
+      "type": "build",
+      "labels": {
+        "build_trigger_id": "",
+        "build_id": "436748a8-2c7b-4931-b6b2-8d27e3b42053",
+        "project_id": "build-with-gemini-516911"
+      }
+    },
+    "timestamp": "2026-12-06T11:54:19.725874387Z",
+    "severity": "INFO",
+    "labels": {
+      "build_tags": "p-run,r-buildpacks,b-universal_builder_20261118a_RC00,service_voicevisit-app"
+    },
+    "logName": "projects/build-with-gemini-516911/logs/cloudbuild",
+    "receiveTimestamp": "2026-12-06T11:54:20.600765190Z"
+  },
+  {
+    "textPayload": "google.python.uv                 0.1.0",
+    "insertId": "436748a8-2c7b-4931-b6b2-8d27e3b42053-87",
+    "resource": {
+      "type": "build",
+      "labels": {
+        "project_id": "build-with-gemini-516911",
+        "build_trigger_id": "",
+        "build_id": "436748a8-2c7b-4931-b6b2-8d27e3b42053"
+      }
+    },
+    "timestamp": "2026-12-06T11:54:19.725874871Z",
+    "severity": "INFO",
+    "labels": {
+      "build_tags": "p-run,r-buildpacks,b-universal_builder_20261118a_RC00,service_voicevisit-app"
+    },
+    "logName": "projects/build-with-gemini-516911/logs/cloudbuild",
+    "receiveTimestamp": "2026-12-06T11:54:20.600765190Z"
+  },
+  {
+    "textPayload": "google.python.missing-entrypoint 0.9.0",
+    "insertId": "436748a8-2c7b-4931-b6b2-8d27e3b42053-88",
+    "resource": {
+      "type": "build",
+      "labels": {
+        "build_trigger_id": "",
+        "build_id": "436748a8-2c7b-4931-b6b2-8d27e3b42053",
+        "project_id": "build-with-gemini-516911"
+      }
+    },
+    "timestamp": "2026-12-06T11:54:19.725875323Z",
+    "severity": "INFO",
+    "labels": {
+      "build_tags": "p-run,r-buildpacks,b-universal_builder_20261118a_RC00,service_voicevisit-app"
+    },
+    "logName": "projects/build-with-gemini-516911/logs/cloudbuild",
+    "receiveTimestamp": "2026-12-06T11:54:20.600765190Z"
+  },
+  {
+    "textPayload": "google.utils.label-image         0.0.2",
+    "insertId": "436748a8-2c7b-4931-b6b2-8d27e3b42053-89",
+    "resource": {
+      "type": "build",
+      "labels": {
+        "build_id": "436748a8-2c7b-4931-b6b2-8d27e3b42053",
+        "project_id": "build-with-gemini-516911",
+        "build_trigger_id": ""
+      }
+    },
+    "timestamp": "2026-12-06T11:54:19.725875799Z",
+    "severity": "INFO",
+    "labels": {
+      "build_tags": "p-run,r-buildpacks,b-universal_builder_20261118a_RC00,service_voicevisit-app"
+    },
+    "logName": "projects/build-with-gemini-516911/logs/cloudbuild",
+    "receiveTimestamp": "2026-12-06T11:54:20.600765190Z"
+  },
+  {
+    "textPayload": "google.python.link-runtime       0.0.1",
+    "insertId": "436748a8-2c7b-4931-b6b2-8d27e3b42053-90",
+    "resource": {
+      "type": "build",
+      "labels": {
+        "project_id": "build-with-gemini-516911",
+        "build_trigger_id": "",
+        "build_id": "436748a8-2c7b-4931-b6b2-8d27e3b42053"
+      }
+    },
+    "timestamp": "2026-12-06T11:54:19.725881968Z",
+    "severity": "INFO",
+    "labels": {
+      "build_tags": "p-run,r-buildpacks,b-universal_builder_20261118a_RC00,service_voicevisit-app"
+    },
+    "logName": "projects/build-with-gemini-516911/logs/cloudbuild",
+    "receiveTimestamp": "2026-12-06T11:54:20.600765190Z"
+  },
+  {
+    "textPayload": "=== Running builder ===",
+    "insertId": "436748a8-2c7b-4931-b6b2-8d27e3b42053-91",
+    "resource": {
+      "type": "build",
+      "labels": {
+        "build_trigger_id": "",
+        "build_id": "436748a8-2c7b-4931-b6b2-8d27e3b42053",
+        "project_id": "build-with-gemini-516911"
+      }
+    },
+    "timestamp": "2026-12-06T11:54:19.728559043Z",
+    "severity": "INFO",
+    "labels": {
+      "build_tags": "p-run,r-buildpacks,b-universal_builder_20261118a_RC00,service_voicevisit-app"
+    },
+    "logName": "projects/build-with-gemini-516911/logs/cloudbuild",
+    "receiveTimestamp": "2026-12-06T11:54:20.600765190Z"
+  },
+  {
+    "textPayload": "target distro name/version labels not found, reading /etc/os-release file",
+    "insertId": "436748a8-2c7b-4931-b6b2-8d27e3b42053-92",
+    "resource": {
+      "type": "build",
+      "labels": {
+        "build_id": "436748a8-2c7b-4931-b6b2-8d27e3b42053",
+        "build_trigger_id": "",
+        "project_id": "build-with-gemini-516911"
+      }
+    },
+    "timestamp": "2026-12-06T11:54:19.758931043Z",
+    "severity": "INFO",
+    "labels": {
+      "build_tags": "p-run,r-buildpacks,b-universal_builder_20261118a_RC00,service_voicevisit-app"
+    },
+    "logName": "projects/build-with-gemini-516911/logs/cloudbuild",
+    "receiveTimestamp": "2026-12-06T11:54:20.600765190Z"
+  },
+  {
+    "textPayload": "=== Python - Runtime Using Runner (google.python.runtime@0.9.1) ===",
+    "insertId": "436748a8-2c7b-4931-b6b2-8d27e3b42053-93",
+    "resource": {
+      "type": "build",
+      "labels": {
+        "project_id": "build-with-gemini-516911",
+        "build_id": "436748a8-2c7b-4931-b6b2-8d27e3b42053",
+        "build_trigger_id": ""
+      }
+    },
+    "timestamp": "2026-12-06T11:54:19.775965916Z",
+    "severity": "INFO",
+    "labels": {
+      "build_tags": "p-run,r-buildpacks,b-universal_builder_20261118a_RC00,service_voicevisit-app"
+    },
+    "logName": "projects/build-with-gemini-516911/logs/cloudbuild",
+    "receiveTimestamp": "2026-12-06T11:54:20.600765190Z"
+  },
+  {
+    "textPayload": "layers path: /layers/google.python.runtime/python",
+    "insertId": "436748a8-2c7b-4931-b6b2-8d27e3b42053-94",
+    "resource": {
+      "type": "build",
+      "labels": {
+        "build_id": "436748a8-2c7b-4931-b6b2-8d27e3b42053",
+        "build_trigger_id": "",
+        "project_id": "build-with-gemini-516911"
+      }
+    },
+    "timestamp": "2026-12-06T11:54:19.776466135Z",
+    "severity": "INFO",
+    "labels": {
+      "build_tags": "p-run,r-buildpacks,b-universal_builder_20261118a_RC00,service_voicevisit-app"
+    },
+    "logName": "projects/build-with-gemini-516911/logs/cloudbuild",
+    "receiveTimestamp": "2026-12-06T11:54:20.600765190Z"
+  },
+  {
+    "textPayload": "Python version not specified, using the latest available Python runtime for the stack \"ubuntu2404\"",
+    "insertId": "436748a8-2c7b-4931-b6b2-8d27e3b42053-95",
+    "resource": {
+      "type": "build",
+      "labels": {
+        "build_trigger_id": "",
+        "build_id": "436748a8-2c7b-4931-b6b2-8d27e3b42053",
+        "project_id": "build-with-gemini-516911"
+      }
+    },
+    "timestamp": "2026-12-06T11:54:19.776485603Z",
+    "severity": "INFO",
+    "labels": {
+      "build_tags": "p-run,r-buildpacks,b-universal_builder_20261118a_RC00,service_voicevisit-app"
+    },
+    "logName": "projects/build-with-gemini-516911/logs/cloudbuild",
+    "receiveTimestamp": "2026-12-06T11:54:20.600765190Z"
+  },
+  {
+    "textPayload": "Resolved version 3.14.10 for Python from region asia-southeast1",
+    "insertId": "436748a8-2c7b-4931-b6b2-8d27e3b42053-96",
+    "resource": {
+      "type": "build",
+      "labels": {
+        "build_id": "436748a8-2c7b-4931-b6b2-8d27e3b42053",
+        "project_id": "build-with-gemini-516911",
+        "build_trigger_id": ""
+      }
+    },
+    "timestamp": "2026-12-06T11:54:19.928893323Z",
+    "severity": "INFO",
+    "labels": {
+      "build_tags": "p-run,r-buildpacks,b-universal_builder_20261118a_RC00,service_voicevisit-app"
+    },
+    "logName": "projects/build-with-gemini-516911/logs/cloudbuild",
+    "receiveTimestamp": "2026-12-06T11:54:20.600765190Z"
+  },
+  {
+    "textPayload": "Installing Python v3.14.10.",
+    "insertId": "436748a8-2c7b-4931-b6b2-8d27e3b42053-97",
+    "resource": {
+      "type": "build",
+      "labels": {
+        "project_id": "build-with-gemini-516911",
+        "build_id": "436748a8-2c7b-4931-b6b2-8d27e3b42053",
+        "build_trigger_id": ""
+      }
+    },
+    "timestamp": "2026-12-06T11:54:19.929194360Z",
+    "severity": "INFO",
+    "labels": {
+      "build_tags": "p-run,r-buildpacks,b-universal_builder_20261118a_RC00,service_voicevisit-app"
+    },
+    "logName": "projects/build-with-gemini-516911/logs/cloudbuild",
+    "receiveTimestamp": "2026-12-06T11:54:20.600765190Z"
+  },
+  {
+    "textPayload": "Runtime successfully downloaded from asia-southeast1-docker.pkg.dev/serverless-runtimes/runtimes-ubuntu2404/zstd/python:3.14.10",
+    "insertId": "436748a8-2c7b-4931-b6b2-8d27e3b42053-98",
+    "resource": {
+      "type": "build",
+      "labels": {
+        "project_id": "build-with-gemini-516911",
+        "build_trigger_id": "",
+        "build_id": "436748a8-2c7b-4931-b6b2-8d27e3b42053"
+      }
+    },
+    "timestamp": "2026-12-06T11:54:20.025261911Z",
+    "severity": "INFO",
+    "labels": {
+      "build_tags": "p-run,r-buildpacks,b-universal_builder_20261118a_RC00,service_voicevisit-app"
+    },
+    "logName": "projects/build-with-gemini-516911/logs/cloudbuild",
+    "receiveTimestamp": "2026-12-06T11:54:20.600765190Z"
+  },
+  {
+    "textPayload": "=== Python - Webserver Using Runner (google.python.webserver@0.9.1) ===",
+    "insertId": "436748a8-2c7b-4931-b6b2-8d27e3b42053-99",
+    "resource": {
+      "type": "build",
+      "labels": {
+        "build_trigger_id": "",
+        "build_id": "436748a8-2c7b-4931-b6b2-8d27e3b42053",
+        "project_id": "build-with-gemini-516911"
+      }
+    },
+    "timestamp": "2026-12-06T11:54:22.861289098Z",
+    "severity": "INFO",
+    "labels": {
+      "build_tags": "p-run,r-buildpacks,b-universal_builder_20261118a_RC00,service_voicevisit-app"
+    },
+    "logName": "projects/build-with-gemini-516911/logs/cloudbuild",
+    "receiveTimestamp": "2026-12-06T11:54:23.616566914Z"
+  },
+  {
+    "textPayload": "=== Python - Uv Using Runner (google.python.uv@0.1.0) ===",
+    "insertId": "436748a8-2c7b-4931-b6b2-8d27e3b42053-100",
+    "resource": {
+      "type": "build",
+      "labels": {
+        "project_id": "build-with-gemini-516911",
+        "build_trigger_id": "",
+        "build_id": "436748a8-2c7b-4931-b6b2-8d27e3b42053"
+      }
+    },
+    "timestamp": "2026-12-06T11:54:22.895510990Z",
+    "severity": "INFO",
+    "labels": {
+      "build_tags": "p-run,r-buildpacks,b-universal_builder_20261118a_RC00,service_voicevisit-app"
+    },
+    "logName": "projects/build-with-gemini-516911/logs/cloudbuild",
+    "receiveTimestamp": "2026-12-06T11:54:23.616566914Z"
+  },
+  {
+    "textPayload": "Found requirements.txt, installing with `uv pip install`.",
+    "insertId": "436748a8-2c7b-4931-b6b2-8d27e3b42053-101",
+    "resource": {
+      "type": "build",
+      "labels": {
+        "build_trigger_id": "",
+        "build_id": "436748a8-2c7b-4931-b6b2-8d27e3b42053",
+        "project_id": "build-with-gemini-516911"
+      }
+    },
+    "timestamp": "2026-12-06T11:54:22.911347723Z",
+    "severity": "INFO",
+    "labels": {
+      "build_tags": "p-run,r-buildpacks,b-universal_builder_20261118a_RC00,service_voicevisit-app"
+    },
+    "logName": "projects/build-with-gemini-516911/logs/cloudbuild",
+    "receiveTimestamp": "2026-12-06T11:54:23.616566914Z"
+  },
+  {
+    "textPayload": "***** CACHE MISS: \"uv-dependencies\"",
+    "insertId": "436748a8-2c7b-4931-b6b2-8d27e3b42053-102",
+    "resource": {
+      "type": "build",
+      "labels": {
+        "build_trigger_id": "",
+        "project_id": "build-with-gemini-516911",
+        "build_id": "436748a8-2c7b-4931-b6b2-8d27e3b42053"
+      }
+    },
+    "timestamp": "2026-12-06T11:54:22.915325583Z",
+    "severity": "INFO",
+    "labels": {
+      "build_tags": "p-run,r-buildpacks,b-universal_builder_20261118a_RC00,service_voicevisit-app"
+    },
+    "logName": "projects/build-with-gemini-516911/logs/cloudbuild",
+    "receiveTimestamp": "2026-12-06T11:54:23.616566914Z"
+  },
+  {
+    "textPayload": "***** CACHE MISS: \"uv-dependencies\"",
+    "insertId": "436748a8-2c7b-4931-b6b2-8d27e3b42053-103",
+    "resource": {
+      "type": "build",
+      "labels": {
+        "project_id": "build-with-gemini-516911",
+        "build_id": "436748a8-2c7b-4931-b6b2-8d27e3b42053",
+        "build_trigger_id": ""
+      }
+    },
+    "timestamp": "2026-12-06T11:54:22.915639544Z",
+    "severity": "INFO",
+    "labels": {
+      "build_tags": "p-run,r-buildpacks,b-universal_builder_20261118a_RC00,service_voicevisit-app"
+    },
+    "logName": "projects/build-with-gemini-516911/logs/cloudbuild",
+    "receiveTimestamp": "2026-12-06T11:54:23.616566914Z"
+  },
+  {
+    "textPayload": "Installing application dependencies with uv.",
+    "insertId": "436748a8-2c7b-4931-b6b2-8d27e3b42053-104",
+    "resource": {
+      "type": "build",
+      "labels": {
+        "build_id": "436748a8-2c7b-4931-b6b2-8d27e3b42053",
+        "build_trigger_id": "",
+        "project_id": "build-with-gemini-516911"
+      }
+    },
+    "timestamp": "2026-12-06T11:54:22.916008736Z",
+    "severity": "INFO",
+    "labels": {
+      "build_tags": "p-run,r-buildpacks,b-universal_builder_20261118a_RC00,service_voicevisit-app"
+    },
+    "logName": "projects/build-with-gemini-516911/logs/cloudbuild",
+    "receiveTimestamp": "2026-12-06T11:54:23.616566914Z"
+  },
+  {
+    "textPayload": "Creating isolated layer environment at /layers/google.python.uv/uv-dependencies/.venv",
+    "insertId": "436748a8-2c7b-4931-b6b2-8d27e3b42053-105",
+    "resource": {
+      "type": "build",
+      "labels": {
+        "build_id": "436748a8-2c7b-4931-b6b2-8d27e3b42053",
+        "build_trigger_id": "",
+        "project_id": "build-with-gemini-516911"
+      }
+    },
+    "timestamp": "2026-12-06T11:54:22.916015689Z",
+    "severity": "INFO",
+    "labels": {
+      "build_tags": "p-run,r-buildpacks,b-universal_builder_20261118a_RC00,service_voicevisit-app"
+    },
+    "logName": "projects/build-with-gemini-516911/logs/cloudbuild",
+    "receiveTimestamp": "2026-12-06T11:54:23.616566914Z"
+  },
+  {
+    "textPayload": "Using python 3.14.10 to create virtual environment.",
+    "insertId": "436748a8-2c7b-4931-b6b2-8d27e3b42053-106",
+    "resource": {
+      "type": "build",
+      "labels": {
+        "build_trigger_id": "",
+        "build_id": "436748a8-2c7b-4931-b6b2-8d27e3b42053",
+        "project_id": "build-with-gemini-516911"
+      }
+    },
+    "timestamp": "2026-12-06T11:54:22.919457587Z",
+    "severity": "INFO",
+    "labels": {
+      "build_tags": "p-run,r-buildpacks,b-universal_builder_20261118a_RC00,service_voicevisit-app"
+    },
+    "logName": "projects/build-with-gemini-516911/logs/cloudbuild",
+    "receiveTimestamp": "2026-12-06T11:54:23.616566914Z"
+  },
+  {
+    "textPayload": "--------------------------------------------------------------------------------",
+    "insertId": "436748a8-2c7b-4931-b6b2-8d27e3b42053-107",
+    "resource": {
+      "type": "build",
+      "labels": {
+        "project_id": "build-with-gemini-516911",
+        "build_trigger_id": "",
+        "build_id": "436748a8-2c7b-4931-b6b2-8d27e3b42053"
+      }
+    },
+    "timestamp": "2026-12-06T11:54:22.919470108Z",
+    "severity": "INFO",
+    "labels": {
+      "build_tags": "p-run,r-buildpacks,b-universal_builder_20261118a_RC00,service_voicevisit-app"
+    },
+    "logName": "projects/build-with-gemini-516911/logs/cloudbuild",
+    "receiveTimestamp": "2026-12-06T11:54:23.616566914Z"
+  },
+  {
+    "textPayload": "Running \"uv venv /layers/google.python.uv/uv-dependencies/.venv --clear --python 3.14.10\"",
+    "insertId": "436748a8-2c7b-4931-b6b2-8d27e3b42053-108",
+    "resource": {
+      "type": "build",
+      "labels": {
+        "build_id": "436748a8-2c7b-4931-b6b2-8d27e3b42053",
+        "build_trigger_id": "",
+        "project_id": "build-with-gemini-516911"
+      }
+    },
+    "timestamp": "2026-12-06T11:54:22.919471999Z",
+    "severity": "INFO",
+    "labels": {
+      "build_tags": "p-run,r-buildpacks,b-universal_builder_20261118a_RC00,service_voicevisit-app"
+    },
+    "logName": "projects/build-with-gemini-516911/logs/cloudbuild",
+    "receiveTimestamp": "2026-12-06T11:54:23.616566914Z"
+  },
+  {
+    "textPayload": "Using CPython 3.14.10 interpreter at: ",
+    "insertId": "436748a8-2c7b-4931-b6b2-8d27e3b42053-109",
+    "resource": {
+      "type": "build",
+      "labels": {
+        "build_trigger_id": "",
+        "project_id": "build-with-gemini-516911",
+        "build_id": "436748a8-2c7b-4931-b6b2-8d27e3b42053"
+      }
+    },
+    "timestamp": "2026-12-06T11:54:23.199903769Z",
+    "severity": "INFO",
+    "labels": {
+      "build_tags": "p-run,r-buildpacks,b-universal_builder_20261118a_RC00,service_voicevisit-app"
+    },
+    "logName": "projects/build-with-gemini-516911/logs/cloudbuild",
+    "receiveTimestamp": "2026-12-06T11:54:23.616566914Z"
+  },
+  {
+    "textPayload": "/layers/google.python.runtime/python/bin/python3.14",
+    "insertId": "436748a8-2c7b-4931-b6b2-8d27e3b42053-110",
+    "resource": {
+      "type": "build",
+      "labels": {
+        "project_id": "build-with-gemini-516911",
+        "build_id": "436748a8-2c7b-4931-b6b2-8d27e3b42053",
+        "build_trigger_id": ""
+      }
+    },
+    "timestamp": "2026-12-06T11:54:23.199915588Z",
+    "severity": "INFO",
+    "labels": {
+      "build_tags": "p-run,r-buildpacks,b-universal_builder_20261118a_RC00,service_voicevisit-app"
+    },
+    "logName": "projects/build-with-gemini-516911/logs/cloudbuild",
+    "receiveTimestamp": "2026-12-06T11:54:23.616566914Z"
+  },
+  {
+    "textPayload": "Creating virtual environment at: /layers/google.python.uv/uv-dependencies/.venv",
+    "insertId": "436748a8-2c7b-4931-b6b2-8d27e3b42053-111",
+    "resource": {
+      "type": "build",
+      "labels": {
+        "build_id": "436748a8-2c7b-4931-b6b2-8d27e3b42053",
+        "project_id": "build-with-gemini-516911",
+        "build_trigger_id": ""
+      }
+    },
+    "timestamp": "2026-12-06T11:54:23.199917437Z",
+    "severity": "INFO",
+    "labels": {
+      "build_tags": "p-run,r-buildpacks,b-universal_builder_20261118a_RC00,service_voicevisit-app"
+    },
+    "logName": "projects/build-with-gemini-516911/logs/cloudbuild",
+    "receiveTimestamp": "2026-12-06T11:54:23.616566914Z"
+  },
+  {
+    "textPayload": "Done \"uv venv /layers/google.python.uv/uv-dependencies/.venv --cle...\" (283.503413ms)",
+    "insertId": "436748a8-2c7b-4931-b6b2-8d27e3b42053-112",
+    "resource": {
+      "type": "build",
+      "labels": {
+        "build_id": "436748a8-2c7b-4931-b6b2-8d27e3b42053",
+        "project_id": "build-with-gemini-516911",
+        "build_trigger_id": ""
+      }
+    },
+    "timestamp": "2026-12-06T11:54:23.203024450Z",
+    "severity": "INFO",
+    "labels": {
+      "build_tags": "p-run,r-buildpacks,b-universal_builder_20261118a_RC00,service_voicevisit-app"
+    },
+    "logName": "projects/build-with-gemini-516911/logs/cloudbuild",
+    "receiveTimestamp": "2026-12-06T11:54:23.616566914Z"
+  },
+  {
+    "textPayload": "Installing dependencies from /layers/google.python.webserver/gunicorn/requirements.txt...",
+    "insertId": "436748a8-2c7b-4931-b6b2-8d27e3b42053-113",
+    "resource": {
+      "type": "build",
+      "labels": {
+        "project_id": "build-with-gemini-516911",
+        "build_trigger_id": "",
+        "build_id": "436748a8-2c7b-4931-b6b2-8d27e3b42053"
+      }
+    },
+    "timestamp": "2026-12-06T11:54:23.203047393Z",
+    "severity": "INFO",
+    "labels": {
+      "build_tags": "p-run,r-buildpacks,b-universal_builder_20261118a_RC00,service_voicevisit-app"
+    },
+    "logName": "projects/build-with-gemini-516911/logs/cloudbuild",
+    "receiveTimestamp": "2026-12-06T11:54:23.616566914Z"
+  },
+  {
+    "textPayload": "--------------------------------------------------------------------------------",
+    "insertId": "436748a8-2c7b-4931-b6b2-8d27e3b42053-114",
+    "resource": {
+      "type": "build",
+      "labels": {
+        "build_id": "436748a8-2c7b-4931-b6b2-8d27e3b42053",
+        "build_trigger_id": "",
+        "project_id": "build-with-gemini-516911"
+      }
+    },
+    "timestamp": "2026-12-06T11:54:23.203049708Z",
+    "severity": "INFO",
+    "labels": {
+      "build_tags": "p-run,r-buildpacks,b-universal_builder_20261118a_RC00,service_voicevisit-app"
+    },
+    "logName": "projects/build-with-gemini-516911/logs/cloudbuild",
+    "receiveTimestamp": "2026-12-06T11:54:23.616566914Z"
+  },
+  {
+    "textPayload": "Running \"uv pip install -r /layers/google.python.webserver/gunicorn/requirements.txt --reinstall --link-mode=copy --no-cache (VIRTUAL_ENV=/layers/google.python.uv/uv-dependencies/.venv)\"",
+    "insertId": "436748a8-2c7b-4931-b6b2-8d27e3b42053-115",
+    "resource": {
+      "type": "build",
+      "labels": {
+        "build_id": "436748a8-2c7b-4931-b6b2-8d27e3b42053",
+        "project_id": "build-with-gemini-516911",
+        "build_trigger_id": ""
+      }
+    },
+    "timestamp": "2026-12-06T11:54:23.203054199Z",
+    "severity": "INFO",
+    "labels": {
+      "build_tags": "p-run,r-buildpacks,b-universal_builder_20261118a_RC00,service_voicevisit-app"
+    },
+    "logName": "projects/build-with-gemini-516911/logs/cloudbuild",
+    "receiveTimestamp": "2026-12-06T11:54:23.616566914Z"
+  },
+  {
+    "textPayload": "Using Python 3.14.10 environment at: /layers/google.python.uv/uv-dependencies/.venv",
+    "insertId": "436748a8-2c7b-4931-b6b2-8d27e3b42053-116",
+    "resource": {
+      "type": "build",
+      "labels": {
+        "project_id": "build-with-gemini-516911",
+        "build_id": "436748a8-2c7b-4931-b6b2-8d27e3b42053",
+        "build_trigger_id": ""
+      }
+    },
+    "timestamp": "2026-12-06T11:54:23.443100795Z",
+    "severity": "INFO",
+    "labels": {
+      "build_tags": "p-run,r-buildpacks,b-universal_builder_20261118a_RC00,service_voicevisit-app"
+    },
+    "logName": "projects/build-with-gemini-516911/logs/cloudbuild",
+    "receiveTimestamp": "2026-12-06T11:54:23.616566914Z"
+  },
+  {
+    "textPayload": "Resolved 2 packages in 285ms",
+    "insertId": "436748a8-2c7b-4931-b6b2-8d27e3b42053-117",
+    "resource": {
+      "type": "build",
+      "labels": {
+        "project_id": "build-with-gemini-516911",
+        "build_id": "436748a8-2c7b-4931-b6b2-8d27e3b42053",
+        "build_trigger_id": ""
+      }
+    },
+    "timestamp": "2026-12-06T11:54:23.733594164Z",
+    "severity": "INFO",
+    "labels": {
+      "build_tags": "p-run,r-buildpacks,b-universal_builder_20261118a_RC00,service_voicevisit-app"
+    },
+    "logName": "projects/build-with-gemini-516911/logs/cloudbuild",
+    "receiveTimestamp": "2026-12-06T11:54:24.614746998Z"
+  },
+  {
+    "textPayload": "Prepared 2 packages in 30ms",
+    "insertId": "436748a8-2c7b-4931-b6b2-8d27e3b42053-118",
+    "resource": {
+      "type": "build",
+      "labels": {
+        "project_id": "build-with-gemini-516911",
+        "build_trigger_id": "",
+        "build_id": "436748a8-2c7b-4931-b6b2-8d27e3b42053"
+      }
+    },
+    "timestamp": "2026-12-06T11:54:23.762573466Z",
+    "severity": "INFO",
+    "labels": {
+      "build_tags": "p-run,r-buildpacks,b-universal_builder_20261118a_RC00,service_voicevisit-app"
+    },
+    "logName": "projects/build-with-gemini-516911/logs/cloudbuild",
+    "receiveTimestamp": "2026-12-06T11:54:24.614746998Z"
+  },
+  {
+    "textPayload": "Installed 2 packages in 53ms",
+    "insertId": "436748a8-2c7b-4931-b6b2-8d27e3b42053-119",
+    "resource": {
+      "type": "build",
+      "labels": {
+        "build_id": "436748a8-2c7b-4931-b6b2-8d27e3b42053",
+        "project_id": "build-with-gemini-516911",
+        "build_trigger_id": ""
+      }
+    },
+    "timestamp": "2026-12-06T11:54:23.815642766Z",
+    "severity": "INFO",
+    "labels": {
+      "build_tags": "p-run,r-buildpacks,b-universal_builder_20261118a_RC00,service_voicevisit-app"
+    },
+    "logName": "projects/build-with-gemini-516911/logs/cloudbuild",
+    "receiveTimestamp": "2026-12-06T11:54:24.614746998Z"
+  },
+  {
+    "textPayload": " + gunicorn",
+    "insertId": "436748a8-2c7b-4931-b6b2-8d27e3b42053-120",
+    "resource": {
+      "type": "build",
+      "labels": {
+        "build_trigger_id": "",
+        "project_id": "build-with-gemini-516911",
+        "build_id": "436748a8-2c7b-4931-b6b2-8d27e3b42053"
+      }
+    },
+    "timestamp": "2026-12-06T11:54:23.815660896Z",
+    "severity": "INFO",
+    "labels": {
+      "build_tags": "p-run,r-buildpacks,b-universal_builder_20261118a_RC00,service_voicevisit-app"
+    },
+    "logName": "projects/build-with-gemini-516911/logs/cloudbuild",
+    "receiveTimestamp": "2026-12-06T11:54:24.614746998Z"
+  },
+  {
+    "textPayload": "==22.0.0",
+    "insertId": "436748a8-2c7b-4931-b6b2-8d27e3b42053-121",
+    "resource": {
+      "type": "build",
+      "labels": {
+        "build_id": "436748a8-2c7b-4931-b6b2-8d27e3b42053",
+        "project_id": "build-with-gemini-516911",
+        "build_trigger_id": ""
+      }
+    },
+    "timestamp": "2026-12-06T11:54:23.815772549Z",
+    "severity": "INFO",
+    "labels": {
+      "build_tags": "p-run,r-buildpacks,b-universal_builder_20261118a_RC00,service_voicevisit-app"
+    },
+    "logName": "projects/build-with-gemini-516911/logs/cloudbuild",
+    "receiveTimestamp": "2026-12-06T11:54:24.614746998Z"
+  },
+  {
+    "textPayload": " + packaging==26.4",
+    "insertId": "436748a8-2c7b-4931-b6b2-8d27e3b42053-122",
+    "resource": {
+      "type": "build",
+      "labels": {
+        "build_id": "436748a8-2c7b-4931-b6b2-8d27e3b42053",
+        "build_trigger_id": "",
+        "project_id": "build-with-gemini-516911"
+      }
+    },
+    "timestamp": "2026-12-06T11:54:23.815781283Z",
+    "severity": "INFO",
+    "labels": {
+      "build_tags": "p-run,r-buildpacks,b-universal_builder_20261118a_RC00,service_voicevisit-app"
+    },
+    "logName": "projects/build-with-gemini-516911/logs/cloudbuild",
+    "receiveTimestamp": "2026-12-06T11:54:24.614746998Z"
+  },
+  {
+    "textPayload": "Done \"uv pip install -r /layers/google.python.webserver/gunicorn/r...\" (625.063597ms)",
+    "insertId": "436748a8-2c7b-4931-b6b2-8d27e3b42053-123",
+    "resource": {
+      "type": "build",
+      "labels": {
+        "build_id": "436748a8-2c7b-4931-b6b2-8d27e3b42053",
+        "build_trigger_id": "",
+        "project_id": "build-with-gemini-516911"
+      }
+    },
+    "timestamp": "2026-12-06T11:54:23.828300927Z",
+    "severity": "INFO",
+    "labels": {
+      "build_tags": "p-run,r-buildpacks,b-universal_builder_20261118a_RC00,service_voicevisit-app"
+    },
+    "logName": "projects/build-with-gemini-516911/logs/cloudbuild",
+    "receiveTimestamp": "2026-12-06T11:54:24.614746998Z"
+  },
+  {
+    "textPayload": "Dependencies from requirements.txt installed to virtual environment at /layers/google.python.uv/uv-dependencies/.venv",
+    "insertId": "436748a8-2c7b-4931-b6b2-8d27e3b42053-124",
+    "resource": {
+      "type": "build",
+      "labels": {
+        "build_id": "436748a8-2c7b-4931-b6b2-8d27e3b42053",
+        "build_trigger_id": "",
+        "project_id": "build-with-gemini-516911"
+      }
+    },
+    "timestamp": "2026-12-06T11:54:23.829119294Z",
+    "severity": "INFO",
+    "labels": {
+      "build_tags": "p-run,r-buildpacks,b-universal_builder_20261118a_RC00,service_voicevisit-app"
+    },
+    "logName": "projects/build-with-gemini-516911/logs/cloudbuild",
+    "receiveTimestamp": "2026-12-06T11:54:24.614746998Z"
+  },
+  {
+    "textPayload": "--------------------------------------------------------------------------------",
+    "insertId": "436748a8-2c7b-4931-b6b2-8d27e3b42053-125",
+    "resource": {
+      "type": "build",
+      "labels": {
+        "build_id": "436748a8-2c7b-4931-b6b2-8d27e3b42053",
+        "project_id": "build-with-gemini-516911",
+        "build_trigger_id": ""
+      }
+    },
+    "timestamp": "2026-12-06T11:54:23.829134344Z",
+    "severity": "INFO",
+    "labels": {
+      "build_tags": "p-run,r-buildpacks,b-universal_builder_20261118a_RC00,service_voicevisit-app"
+    },
+    "logName": "projects/build-with-gemini-516911/logs/cloudbuild",
+    "receiveTimestamp": "2026-12-06T11:54:24.614746998Z"
+  },
+  {
+    "textPayload": "Running \"python3 -m compileall --invalidation-mode unchecked-hash -qq /layers/google.python.uv/uv-dependencies/.venv\"",
+    "insertId": "436748a8-2c7b-4931-b6b2-8d27e3b42053-126",
+    "resource": {
+      "type": "build",
+      "labels": {
+        "project_id": "build-with-gemini-516911",
+        "build_id": "436748a8-2c7b-4931-b6b2-8d27e3b42053",
+        "build_trigger_id": ""
+      }
+    },
+    "timestamp": "2026-12-06T11:54:23.829136124Z",
+    "severity": "INFO",
+    "labels": {
+      "build_tags": "p-run,r-buildpacks,b-universal_builder_20261118a_RC00,service_voicevisit-app"
+    },
+    "logName": "projects/build-with-gemini-516911/logs/cloudbuild",
+    "receiveTimestamp": "2026-12-06T11:54:24.614746998Z"
+  },
+  {
+    "textPayload": "Done \"python3 -m compileall --invalidation-mode unchecked-hash -qq...\" (1.077418263s)",
+    "insertId": "436748a8-2c7b-4931-b6b2-8d27e3b42053-127",
+    "resource": {
+      "type": "build",
+      "labels": {
+        "build_id": "436748a8-2c7b-4931-b6b2-8d27e3b42053",
+        "project_id": "build-with-gemini-516911",
+        "build_trigger_id": ""
+      }
+    },
+    "timestamp": "2026-12-06T11:54:24.906043738Z",
+    "severity": "INFO",
+    "labels": {
+      "build_tags": "p-run,r-buildpacks,b-universal_builder_20261118a_RC00,service_voicevisit-app"
+    },
+    "logName": "projects/build-with-gemini-516911/logs/cloudbuild",
+    "receiveTimestamp": "2026-12-06T11:54:25.619997923Z"
+  },
+  {
+    "textPayload": "Finished compiling bytecode.",
+    "insertId": "436748a8-2c7b-4931-b6b2-8d27e3b42053-128",
+    "resource": {
+      "type": "build",
+      "labels": {
+        "build_id": "436748a8-2c7b-4931-b6b2-8d27e3b42053",
+        "build_trigger_id": "",
+        "project_id": "build-with-gemini-516911"
+      }
+    },
+    "timestamp": "2026-12-06T11:54:24.906059659Z",
+    "severity": "INFO",
+    "labels": {
+      "build_tags": "p-run,r-buildpacks,b-universal_builder_20261118a_RC00,service_voicevisit-app"
+    },
+    "logName": "projects/build-with-gemini-516911/logs/cloudbuild",
+    "receiveTimestamp": "2026-12-06T11:54:25.619997923Z"
+  },
+  {
+    "textPayload": "Checking for incompatible dependencies.",
+    "insertId": "436748a8-2c7b-4931-b6b2-8d27e3b42053-129",
+    "resource": {
+      "type": "build",
+      "labels": {
+        "project_id": "build-with-gemini-516911",
+        "build_trigger_id": "",
+        "build_id": "436748a8-2c7b-4931-b6b2-8d27e3b42053"
+      }
+    },
+    "timestamp": "2026-12-06T11:54:24.906061561Z",
+    "severity": "INFO",
+    "labels": {
+      "build_tags": "p-run,r-buildpacks,b-universal_builder_20261118a_RC00,service_voicevisit-app"
+    },
+    "logName": "projects/build-with-gemini-516911/logs/cloudbuild",
+    "receiveTimestamp": "2026-12-06T11:54:25.619997923Z"
+  },
+  {
+    "textPayload": "--------------------------------------------------------------------------------",
+    "insertId": "436748a8-2c7b-4931-b6b2-8d27e3b42053-130",
+    "resource": {
+      "type": "build",
+      "labels": {
+        "build_trigger_id": "",
+        "project_id": "build-with-gemini-516911",
+        "build_id": "436748a8-2c7b-4931-b6b2-8d27e3b42053"
+      }
+    },
+    "timestamp": "2026-12-06T11:54:24.906062993Z",
+    "severity": "INFO",
+    "labels": {
+      "build_tags": "p-run,r-buildpacks,b-universal_builder_20261118a_RC00,service_voicevisit-app"
+    },
+    "logName": "projects/build-with-gemini-516911/logs/cloudbuild",
+    "receiveTimestamp": "2026-12-06T11:54:25.619997923Z"
+  },
+  {
+    "textPayload": "Running \"uv pip check (VIRTUAL_ENV=/layers/google.python.uv/uv-dependencies/.venv)\"",
+    "insertId": "436748a8-2c7b-4931-b6b2-8d27e3b42053-131",
+    "resource": {
+      "type": "build",
+      "labels": {
+        "build_id": "436748a8-2c7b-4931-b6b2-8d27e3b42053",
+        "build_trigger_id": "",
+        "project_id": "build-with-gemini-516911"
+      }
+    },
+    "timestamp": "2026-12-06T11:54:24.906063747Z",
+    "severity": "INFO",
+    "labels": {
+      "build_tags": "p-run,r-buildpacks,b-universal_builder_20261118a_RC00,service_voicevisit-app"
+    },
+    "logName": "projects/build-with-gemini-516911/logs/cloudbuild",
+    "receiveTimestamp": "2026-12-06T11:54:25.619997923Z"
+  },
+  {
+    "textPayload": "Using Python 3.14.10 environment at: /layers/google.python.uv/uv-dependencies/.venv",
+    "insertId": "436748a8-2c7b-4931-b6b2-8d27e3b42053-132",
+    "resource": {
+      "type": "build",
+      "labels": {
+        "project_id": "build-with-gemini-516911",
+        "build_trigger_id": "",
+        "build_id": "436748a8-2c7b-4931-b6b2-8d27e3b42053"
+      }
+    },
+    "timestamp": "2026-12-06T11:54:25.106846210Z",
+    "severity": "INFO",
+    "labels": {
+      "build_tags": "p-run,r-buildpacks,b-universal_builder_20261118a_RC00,service_voicevisit-app"
+    },
+    "logName": "projects/build-with-gemini-516911/logs/cloudbuild",
+    "receiveTimestamp": "2026-12-06T11:54:25.619997923Z"
+  },
+  {
+    "textPayload": "Checked 2 packages in 177ms",
+    "insertId": "436748a8-2c7b-4931-b6b2-8d27e3b42053-133",
+    "resource": {
+      "type": "build",
+      "labels": {
+        "build_trigger_id": "",
+        "build_id": "436748a8-2c7b-4931-b6b2-8d27e3b42053",
+        "project_id": "build-with-gemini-516911"
+      }
+    },
+    "timestamp": "2026-12-06T11:54:25.106860630Z",
+    "severity": "INFO",
+    "labels": {
+      "build_tags": "p-run,r-buildpacks,b-universal_builder_20261118a_RC00,service_voicevisit-app"
+    },
+    "logName": "projects/build-with-gemini-516911/logs/cloudbuild",
+    "receiveTimestamp": "2026-12-06T11:54:25.619997923Z"
+  },
+  {
+    "textPayload": "All installed packages are compatible",
+    "insertId": "436748a8-2c7b-4931-b6b2-8d27e3b42053-134",
+    "resource": {
+      "type": "build",
+      "labels": {
+        "build_id": "436748a8-2c7b-4931-b6b2-8d27e3b42053",
+        "build_trigger_id": "",
+        "project_id": "build-with-gemini-516911"
+      }
+    },
+    "timestamp": "2026-12-06T11:54:25.106862853Z",
+    "severity": "INFO",
+    "labels": {
+      "build_tags": "p-run,r-buildpacks,b-universal_builder_20261118a_RC00,service_voicevisit-app"
+    },
+    "logName": "projects/build-with-gemini-516911/logs/cloudbuild",
+    "receiveTimestamp": "2026-12-06T11:54:25.619997923Z"
+  },
+  {
+    "textPayload": "Done \"uv pip check (VIRTUAL_ENV=/layers/google.python.uv/uv-depend...\" (203.674323ms)",
+    "insertId": "436748a8-2c7b-4931-b6b2-8d27e3b42053-135",
+    "resource": {
+      "type": "build",
+      "labels": {
+        "build_id": "436748a8-2c7b-4931-b6b2-8d27e3b42053",
+        "project_id": "build-with-gemini-516911",
+        "build_trigger_id": ""
+      }
+    },
+    "timestamp": "2026-12-06T11:54:25.109707578Z",
+    "severity": "INFO",
+    "labels": {
+      "build_tags": "p-run,r-buildpacks,b-universal_builder_20261118a_RC00,service_voicevisit-app"
+    },
+    "logName": "projects/build-with-gemini-516911/logs/cloudbuild",
+    "receiveTimestamp": "2026-12-06T11:54:25.619997923Z"
+  },
+  {
+    "textPayload": "=== Python - Missing Entrypoint Using Runner (google.python.missing-entrypoint@0.9.0) ===",
+    "insertId": "436748a8-2c7b-4931-b6b2-8d27e3b42053-136",
+    "resource": {
+      "type": "build",
+      "labels": {
+        "build_trigger_id": "",
+        "project_id": "build-with-gemini-516911",
+        "build_id": "436748a8-2c7b-4931-b6b2-8d27e3b42053"
+      }
+    },
+    "timestamp": "2026-12-06T11:54:25.134869092Z",
+    "severity": "INFO",
+    "labels": {
+      "build_tags": "p-run,r-buildpacks,b-universal_builder_20261118a_RC00,service_voicevisit-app"
+    },
+    "logName": "projects/build-with-gemini-516911/logs/cloudbuild",
+    "receiveTimestamp": "2026-12-06T11:54:25.619997923Z"
+  },
+  {
+    "textPayload": "Python version not specified, using the latest available Python runtime for the stack \"ubuntu2404\"",
+    "insertId": "436748a8-2c7b-4931-b6b2-8d27e3b42053-137",
+    "resource": {
+      "type": "build",
+      "labels": {
+        "build_trigger_id": "",
+        "build_id": "436748a8-2c7b-4931-b6b2-8d27e3b42053",
+        "project_id": "build-with-gemini-516911"
+      }
+    },
+    "timestamp": "2026-12-06T11:54:25.134887150Z",
+    "severity": "INFO",
+    "labels": {
+      "build_tags": "p-run,r-buildpacks,b-universal_builder_20261118a_RC00,service_voicevisit-app"
+    },
+    "logName": "projects/build-with-gemini-516911/logs/cloudbuild",
+    "receiveTimestamp": "2026-12-06T11:54:25.619997923Z"
+  },
+  {
+    "textPayload": "--------------------------------------------------------------------------------",
+    "insertId": "436748a8-2c7b-4931-b6b2-8d27e3b42053-138",
+    "resource": {
+      "type": "build",
+      "labels": {
+        "build_id": "436748a8-2c7b-4931-b6b2-8d27e3b42053",
+        "build_trigger_id": "",
+        "project_id": "build-with-gemini-516911"
+      }
+    },
+    "timestamp": "2026-12-06T11:54:25.149094159Z",
+    "severity": "INFO",
+    "labels": {
+      "build_tags": "p-run,r-buildpacks,b-universal_builder_20261118a_RC00,service_voicevisit-app"
+    },
+    "logName": "projects/build-with-gemini-516911/logs/cloudbuild",
+    "receiveTimestamp": "2026-12-06T11:54:25.619997923Z"
+  },
+  {
+    "textPayload": "failed to build: (error ID: 186eee04):",
+    "insertId": "436748a8-2c7b-4931-b6b2-8d27e3b42053-139",
+    "resource": {
+      "type": "build",
+      "labels": {
+        "build_trigger_id": "",
+        "build_id": "436748a8-2c7b-4931-b6b2-8d27e3b42053",
+        "project_id": "build-with-gemini-516911"
+      }
+    },
+    "timestamp": "2026-12-06T11:54:25.149110476Z",
+    "severity": "INFO",
+    "labels": {
+      "build_tags": "p-run,r-buildpacks,b-universal_builder_20261118a_RC00,service_voicevisit-app"
+    },
+    "logName": "projects/build-with-gemini-516911/logs/cloudbuild",
+    "receiveTimestamp": "2026-12-06T11:54:25.619997923Z"
+  },
+  {
+    "textPayload": "for Python, provide a main.py or app.py file or set an entrypoint with \"GOOGLE_ENTRYPOINT\" env var or by creating a \"Procfile\" file",
+    "insertId": "436748a8-2c7b-4931-b6b2-8d27e3b42053-140",
+    "resource": {
+      "type": "build",
+      "labels": {
+        "build_trigger_id": "",
+        "build_id": "436748a8-2c7b-4931-b6b2-8d27e3b42053",
+        "project_id": "build-with-gemini-516911"
+      }
+    },
+    "timestamp": "2026-12-06T11:54:25.149115907Z",
+    "severity": "INFO",
+    "labels": {
+      "build_tags": "p-run,r-buildpacks,b-universal_builder_20261118a_RC00,service_voicevisit-app"
+    },
+    "logName": "projects/build-with-gemini-516911/logs/cloudbuild",
+    "receiveTimestamp": "2026-12-06T11:54:25.619997923Z"
+  },
+  {
+    "textPayload": "--------------------------------------------------------------------------------",
+    "insertId": "436748a8-2c7b-4931-b6b2-8d27e3b42053-141",
+    "resource": {
+      "type": "build",
+      "labels": {
+        "build_trigger_id": "",
+        "build_id": "436748a8-2c7b-4931-b6b2-8d27e3b42053",
+        "project_id": "build-with-gemini-516911"
+      }
+    },
+    "timestamp": "2026-12-06T11:54:25.149448771Z",
+    "severity": "INFO",
+    "labels": {
+      "build_tags": "p-run,r-buildpacks,b-universal_builder_20261118a_RC00,service_voicevisit-app"
+    },
+    "logName": "projects/build-with-gemini-516911/logs/cloudbuild",
+    "receiveTimestamp": "2026-12-06T11:54:25.619997923Z"
+  },
+  {
+    "textPayload": "Sorry your project couldn't be built.",
+    "insertId": "436748a8-2c7b-4931-b6b2-8d27e3b42053-142",
+    "resource": {
+      "type": "build",
+      "labels": {
+        "build_id": "436748a8-2c7b-4931-b6b2-8d27e3b42053",
+        "build_trigger_id": "",
+        "project_id": "build-with-gemini-516911"
+      }
+    },
+    "timestamp": "2026-12-06T11:54:25.149456301Z",
+    "severity": "INFO",
+    "labels": {
+      "build_tags": "p-run,r-buildpacks,b-universal_builder_20261118a_RC00,service_voicevisit-app"
+    },
+    "logName": "projects/build-with-gemini-516911/logs/cloudbuild",
+    "receiveTimestamp": "2026-12-06T11:54:25.619997923Z"
+  },
+  {
+    "textPayload": "Our documentation explains ways to configure Buildpacks to better recognise your project:",
+    "insertId": "436748a8-2c7b-4931-b6b2-8d27e3b42053-143",
+    "resource": {
+      "type": "build",
+      "labels": {
+        "build_trigger_id": "",
+        "build_id": "436748a8-2c7b-4931-b6b2-8d27e3b42053",
+        "project_id": "build-with-gemini-516911"
+      }
+    },
+    "timestamp": "2026-12-06T11:54:25.149457607Z",
+    "severity": "INFO",
+    "labels": {
+      "build_tags": "p-run,r-buildpacks,b-universal_builder_20261118a_RC00,service_voicevisit-app"
+    },
+    "logName": "projects/build-with-gemini-516911/logs/cloudbuild",
+    "receiveTimestamp": "2026-12-06T11:54:25.619997923Z"
+  },
+  {
+    "textPayload": " -> https://cloud.google.com/docs/buildpacks/overview",
+    "insertId": "436748a8-2c7b-4931-b6b2-8d27e3b42053-144",
+    "resource": {
+      "type": "build",
+      "labels": {
+        "build_id": "436748a8-2c7b-4931-b6b2-8d27e3b42053",
+        "build_trigger_id": "",
+        "project_id": "build-with-gemini-516911"
+      }
+    },
+    "timestamp": "2026-12-06T11:54:25.149458874Z",
+    "severity": "INFO",
+    "labels": {
+      "build_tags": "p-run,r-buildpacks,b-universal_builder_20261118a_RC00,service_voicevisit-app"
+    },
+    "logName": "projects/build-with-gemini-516911/logs/cloudbuild",
+    "receiveTimestamp": "2026-12-06T11:54:25.619997923Z"
+  },
+  {
+    "textPayload": "If you think you've found an issue, please report it:",
+    "insertId": "436748a8-2c7b-4931-b6b2-8d27e3b42053-145",
+    "resource": {
+      "type": "build",
+      "labels": {
+        "build_trigger_id": "",
+        "build_id": "436748a8-2c7b-4931-b6b2-8d27e3b42053",
+        "project_id": "build-with-gemini-516911"
+      }
+    },
+    "timestamp": "2026-12-06T11:54:25.149459687Z",
+    "severity": "INFO",
+    "labels": {
+      "build_tags": "p-run,r-buildpacks,b-universal_builder_20261118a_RC00,service_voicevisit-app"
+    },
+    "logName": "projects/build-with-gemini-516911/logs/cloudbuild",
+    "receiveTimestamp": "2026-12-06T11:54:25.619997923Z"
+  },
+  {
+    "textPayload": " -> https://github.com/GoogleCloudPlatform/buildpacks/issues/new",
+    "insertId": "436748a8-2c7b-4931-b6b2-8d27e3b42053-146",
+    "resource": {
+      "type": "build",
+      "labels": {
+        "build_trigger_id": "",
+        "build_id": "436748a8-2c7b-4931-b6b2-8d27e3b42053",
+        "project_id": "build-with-gemini-516911"
+      }
+    },
+    "timestamp": "2026-12-06T11:54:25.149460884Z",
+    "severity": "INFO",
+    "labels": {
+      "build_tags": "p-run,r-buildpacks,b-universal_builder_20261118a_RC00,service_voicevisit-app"
+    },
+    "logName": "projects/build-with-gemini-516911/logs/cloudbuild",
+    "receiveTimestamp": "2026-12-06T11:54:25.619997923Z"
+  },
+  {
+    "textPayload": "--------------------------------------------------------------------------------",
+    "insertId": "436748a8-2c7b-4931-b6b2-8d27e3b42053-147",
+    "resource": {
+      "type": "build",
+      "labels": {
+        "build_trigger_id": "",
+        "project_id": "build-with-gemini-516911",
+        "build_id": "436748a8-2c7b-4931-b6b2-8d27e3b42053"
+      }
+    },
+    "timestamp": "2026-12-06T11:54:25.149461725Z",
+    "severity": "INFO",
+    "labels": {
+      "build_tags": "p-run,r-buildpacks,b-universal_builder_20261118a_RC00,service_voicevisit-app"
+    },
+    "logName": "projects/build-with-gemini-516911/logs/cloudbuild",
+    "receiveTimestamp": "2026-12-06T11:54:25.619997923Z"
+  },
+  {
+    "textPayload": "ERROR: failed to build: exit status 1",
+    "insertId": "436748a8-2c7b-4931-b6b2-8d27e3b42053-148",
+    "resource": {
+      "type": "build",
+      "labels": {
+        "build_id": "436748a8-2c7b-4931-b6b2-8d27e3b42053",
+        "build_trigger_id": "",
+        "project_id": "build-with-gemini-516911"
+      }
+    },
+    "timestamp": "2026-12-06T11:54:25.151217728Z",
+    "severity": "INFO",
+    "labels": {
+      "build_tags": "p-run,r-buildpacks,b-universal_builder_20261118a_RC00,service_voicevisit-app"
+    },
+    "logName": "projects/build-with-gemini-516911/logs/cloudbuild",
+    "receiveTimestamp": "2026-12-06T11:54:25.619997923Z"
+  },
+  {
+    "textPayload": "Failure: builder failed: exit status 51",
+    "insertId": "436748a8-2c7b-4931-b6b2-8d27e3b42053-149",
+    "resource": {
+      "type": "build",
+      "labels": {
+        "project_id": "build-with-gemini-516911",
+        "build_trigger_id": "",
+        "build_id": "436748a8-2c7b-4931-b6b2-8d27e3b42053"
+      }
+    },
+    "timestamp": "2026-12-06T11:54:25.152727346Z",
+    "severity": "INFO",
+    "labels": {
+      "build_tags": "p-run,r-buildpacks,b-universal_builder_20261118a_RC00,service_voicevisit-app"
+    },
+    "logName": "projects/build-with-gemini-516911/logs/cloudbuild",
+    "receiveTimestamp": "2026-12-06T11:54:25.619997923Z"
+  },
+  {
+    "textPayload": "ERROR",
+    "insertId": "436748a8-2c7b-4931-b6b2-8d27e3b42053-150",
+    "resource": {
+      "type": "build",
+      "labels": {
+        "build_trigger_id": "",
+        "project_id": "build-with-gemini-516911",
+        "build_id": "436748a8-2c7b-4931-b6b2-8d27e3b42053"
+      }
+    },
+    "timestamp": "2026-12-06T11:54:26.432607310Z",
+    "severity": "INFO",
+    "labels": {
+      "build_tags": "p-run,r-buildpacks,b-universal_builder_20261118a_RC00,service_voicevisit-app",
+      "build_step": "MAIN"
+    },
+    "logName": "projects/build-with-gemini-516911/logs/cloudbuild",
+    "receiveTimestamp": "2026-12-06T11:54:26.569743001Z"
+  },
+  {
+    "textPayload": "ERROR: build step 0 \"asia-southeast1-docker.pkg.dev/serverless-runtimes/google-24-full/builder/universal:universal_builder_20261118a_RC00\" failed: step exited with non-zero status: 51",
+    "insertId": "436748a8-2c7b-4931-b6b2-8d27e3b42053-151",
+    "resource": {
+      "type": "build",
+      "labels": {
+        "build_id": "436748a8-2c7b-4931-b6b2-8d27e3b42053",
+        "project_id": "build-with-gemini-516911",
+        "build_trigger_id": ""
+      }
+    },
+    "timestamp": "2026-12-06T11:54:26.432661311Z",
+    "severity": "INFO",
+    "labels": {
+      "build_step": "MAIN",
+      "build_tags": "p-run,r-buildpacks,b-universal_builder_20261118a_RC00,service_voicevisit-app"
+    },
+    "logName": "projects/build-with-gemini-516911/logs/cloudbuild",
+    "receiveTimestamp": "2026-12-06T11:54:26.569743001Z"
+  }
+]
