@@ -1,107 +1,159 @@
-# VoiceVisit — ASHA Field Companion
+# VoiceVisit — a voice-first visit logger for ASHA workers
 
-Voice-first AI visit logger and clinical guideline assistant for India's ASHA & Anganwadi community health workers, built with React, Express, `@google/genai`, Firebase Auth (Google Sign-In), Cloud Firestore, and ready for Google Cloud Run.
+> Speak a home visit in Hinglish or English. The agent finds the woman, checks the visit against guideline rules, saves the record, schedules the follow-up, and sends high-risk cases to a supervisor for approval. It reads the result back aloud, and you can correct or undo it.
 
-## Features
+Built with Google Gemini for the **Build with Gemini** hackathon, Problem Statement 2: *Voice-Driven Agentic Workflow Automation*.
 
-- **Mobile-Resolution Field App**: Designed for one-handed mobile use (`396px` viewport on desktop, full screen on mobile) with Push-to-Talk voice recording ("Hold to speak, release to process" via Gemini Audio Transcription), natural Gemini TTS voice read-back, and 1-tap Hinglish/English sample phrases.
-- **Persistent Cloud Firestore Registry**: Signed-in ASHA workers sync woman patient records, confirmed visits, and live tool action logs under owner-isolated Cloud Firestore collections (`/users/{userId}/patients`, `/users/{userId}/visits`, `/users/{userId}/actionLogs`).
-- **ASHA Worker Duties & Guideline Grounding**: Validates Blood Pressure (`>= 140/90` flagged as High-Risk PIH for ANM/Supervisor approval; out-of-range readings challenged) and tracks IFA (Iron) tablets, ANC checkups, HBNC visits, and immunizations.
-- **Spoken Corrections & Atomic Undo**: Supports mid-conversation corrections (e.g., `"Nahi, 140 by 90"`) and safe confirmation/undo that reverts both the visit record and patient snapshot in Cloud Firestore.
-- **Supervisor Dashboard**: Live agent tool-call timeline with latency tracking and Approve / Reject workflow for high-risk referrals with terminal state locking.
+> **Demo only.** All patients are synthetic. The guideline rules are illustrative and are **not clinical guidance**. Do not use this with real patient data.
 
 ---
 
-## Local Development
+## The problem
 
-1. Install dependencies:
-   ```bash
-   npm install
-   ```
-2. Configure environment variables (copy `.env.example` to `.env` and set `GEMINI_API_KEY`):
-   ```bash
-   cp .env.example .env
-   ```
-3. Run the unified Express + Vite development server on port `3000`:
-   ```bash
-   npm run dev
-   ```
-4. Validate TypeScript & Firestore security rules:
-   ```bash
-   npm run lint
-   npx eslint firestore.rules
-   ```
+ASHAs (Accredited Social Health Activists) are community health workers who visit pregnant women and newborns at home. After each visit they record BP, supplements, immunisations and the next visit date in registers and apps. That is slow, done in the evening from memory, and a high-risk reading (for example raised BP in pregnancy) can sit unflagged for days.
 
----
+VoiceVisit lets her do it by voice, on the spot.
 
-## Deploying to Google Cloud Run
+## What it does
 
-### 1. Environment & Prerequisites
+- **Push-to-talk visit capture.** Hold the mic, say the visit, release. Example: *"Lakshmi, saat mahine, BP 130 by 90, iron ki goli di hai."*
+- **Agentic workflow, not just transcription.** Gemini calls tools to look up the beneficiary, validate and stage a visit draft, apply guideline rules, set the follow-up date, and flag risk.
+- **Read-back before save.** Nothing is committed until the worker confirms.
+- **Spoken correction.** *"Nahi, 140 by 90"* updates the draft.
+- **Undo.** Reverts the visit and the patient snapshot together.
+- **Human approval.** Visits at BP ≥ 140/90 are marked high-risk and wait in the supervisor queue for Approve / Reject.
+- **Action view.** A live timeline of each tool call and its status.
+- **Per-user data.** Sign in with Google; each user gets an isolated workspace in Cloud Firestore, seeded with synthetic patients.
 
-Install the [Google Cloud CLI (`gcloud`)](https://cloud.google.com/sdk/docs/install) and [Firebase CLI (`firebase-tools`)](https://firebase.google.com/docs/cli), then enable required Google Cloud APIs on your project (`build-with-gemini-516911`):
+## How it works
 
-```bash
-gcloud auth login
-gcloud config set project build-with-gemini-516911
-
-gcloud services enable \
-  run.googleapis.com \
-  cloudbuild.googleapis.com \
-  artifactregistry.googleapis.com \
-  secretmanager.googleapis.com \
-  firestore.googleapis.com
+```
+ Mic (push-to-talk)
+      │  audio blob
+      ▼
+ React client ──POST /api/visit/transcribe──▶ Express server ──▶ Gemini (speech to text)
+      │                                              │
+      │──POST /api/visit/chat──────────────────────▶ │ Gemini function-calling loop
+      │                                              │   lookup_beneficiary
+      │                                              │   stage_visit_draft
+      │                                              │   confirm_staged_visit
+      │                                              │   undo_last_visit
+      │◀── reply text + tool results ────────────────┘
+      │──POST /api/visit/tts───────────────────────▶ Gemini TTS ──▶ spoken read-back
+      ▼
+ Cloud Firestore  (users/{uid}/patients, visits, actionLogs)
 ```
 
-### 2. Secret Manager Setup (`GEMINI_API_KEY`)
+| Layer | Technology |
+|---|---|
+| Client | React 19, Vite, Tailwind CSS 4, Motion, Lucide |
+| Server | Node 22, Express, TypeScript (run with `tsx`) |
+| AI | `@google/genai` — transcription, tool-calling chat, TTS |
+| Auth and data | Firebase Authentication (Google), Cloud Firestore |
+| Hosting | Google Cloud Run (Dockerfile included) |
 
-Never hardcode API keys or credentials in source code or Dockerfiles. Store `GEMINI_API_KEY` in Google Cloud Secret Manager and grant the Cloud Run runtime service account access:
+**Voice approach.** This version is request/response push-to-talk: record, transcribe, reason with tools, then speak the answer. It does not stream audio over the Gemini Live API, so you cannot interrupt the agent while it speaks.
+
+## Project layout
+
+```
+server.ts                  Express API, Gemini model fallbacks, tool definitions
+src/App.tsx                Auth, tabs, TTS playback, save/undo orchestration
+src/components/            VisitChat, SupervisorPanel, PatientRoster
+src/data/                  Guideline rules and synthetic patients
+src/lib/firestoreStore.ts  Firestore reads/writes and input sanitising
+firestore.rules            Owner-bound, schema-validated security rules
+security_spec.md           Rule invariants and attack cases
+Dockerfile                 Cloud Run image
+```
+
+## Run locally
+
+Prerequisites: Node 22+, a Gemini API key, and a Firebase project with Google sign-in and Firestore enabled.
 
 ```bash
-# Create and populate the secret
-gcloud secrets create GEMINI_API_KEY --replication-policy="automatic"
-echo -n "YOUR_API_KEY" | gcloud secrets versions add GEMINI_API_KEY --data-file=-
+npm install
+cp .env.example .env        # set GEMINI_API_KEY
+npm run dev                 # http://localhost:3000
+```
 
-# Grant the default Cloud Run service account access to read the secret
+Type-check with `npm run lint`.
+
+Use Chrome and allow microphone access. Microphone capture needs `localhost` or HTTPS.
+
+### Configuration
+
+| Variable | Purpose |
+|---|---|
+| `GEMINI_API_KEY` | Gemini API key. Server-side only; never ship it to the browser. |
+| `APP_URL` | Public URL of the app (used on Cloud Run). |
+
+`firebase-applet-config.json` holds the Firebase **web** config. These values identify the project and are public by design. Access is controlled by `firestore.rules` and Authentication. Add your own domain under **Firebase Console → Authentication → Settings → Authorized domains**.
+
+## Deploy to Google Cloud Run
+
+```bash
+gcloud config set project YOUR_PROJECT_ID
+
+gcloud services enable run.googleapis.com cloudbuild.googleapis.com \
+  artifactregistry.googleapis.com secretmanager.googleapis.com firestore.googleapis.com
+
+# Store the key in Secret Manager
+gcloud secrets create GEMINI_API_KEY --replication-policy=automatic
+printf %s "YOUR_API_KEY" | gcloud secrets versions add GEMINI_API_KEY --data-file=-
+
+# Let the Cloud Run runtime service account read it
 gcloud secrets add-iam-policy-binding GEMINI_API_KEY \
-  --member="serviceAccount:1073650783229-compute@developer.gserviceaccount.com" \
+  --member="serviceAccount:YOUR_RUNTIME_SERVICE_ACCOUNT" \
   --role="roles/secretmanager.secretAccessor"
-```
 
-### 3. Database Security Configuration (Cloud Firestore)
+# Deploy the Firestore rules
+firebase deploy --only firestore:rules --project YOUR_PROJECT_ID
 
-VoiceVisit uses strict, owner-bound, schema-validated Firestore Security Rules in `firestore.rules` (enforcing verified Google Auth, parent existence checks, strict field allowlists, PII isolation, and terminal state locking):
-
-```bash
-firebase deploy --only firestore:rules --project build-with-gemini-516911
-```
-
-Key isolation pattern enforced in `firestore.rules`:
-- `/users/{userId}` — Non-PII workspace profile (`isOwner(userId) || isAdmin()`)
-- `/users/{userId}/private/info` — Isolated PII email document (`isOwner(userId)` only)
-- `/users/{userId}/patients/{patientId}` — Beneficiary records (`isOwner(userId)` + `ownerId == userId` list enforcement)
-- `/users/{userId}/visits/{visitId}` — Visit records with patient existence check & terminal referral status lock (`approved` / `rejected`)
-- `/users/{userId}/actionLogs/{logId}` — Immutable agent action audit log
-
-Remember to add your deployed Cloud Run hostname (`*.run.app`) to **Firebase Console > Authentication > Settings > Authorized domains** so Google Sign-In (`signInWithPopup`) works on your Cloud Run URL.
-
-### 4. Cloud Run Deployment Flow
-
-Build and deploy directly from source using the included `Dockerfile`:
-
-```bash
-gcloud run deploy voicevisit-app \
-  --source . \
-  --region asia-southeast1 \
-  --allow-unauthenticated \
+# Build and deploy
+gcloud run deploy voicevisit-app --source . --region asia-southeast1 \
   --set-secrets="GEMINI_API_KEY=GEMINI_API_KEY:latest"
 ```
 
-### 5. Required Campaign Verification Labeling
+Add `--allow-unauthenticated` only for a public demo, and read the limitations below first: the API endpoints are not yet protected by sign-in.
 
-Apply the verification label to the deployed Cloud Run service:
+## Data model and security
 
-```bash
-gcloud run services update voicevisit-app \
-  --update-labels=dev-tutorial=cloud-run-ai-challenge \
-  --region=asia-southeast1
-```
+Data lives under `users/{uid}`:
+
+- `patients/{id}` — synthetic beneficiary records
+- `visits/{id}` — confirmed visits with risk level, notes, follow-up date and approval status
+- `actionLogs/{id}` — tool-call audit entries
+- `private/info` — the user's email, kept apart from the profile
+
+`firestore.rules` denies everything by default, requires a verified signed-in owner, validates field sets and sizes, requires the patient to exist before a visit can reference it, and locks `approved` / `rejected` referrals. `security_spec.md` lists the attack cases the rules are meant to block.
+
+## Demo script (about 90 seconds)
+
+1. Sign in. The roster loads with synthetic patients (two share the name Lakshmi).
+2. Hold the mic: *"Lakshmi Devi, saat mahine, BP 130 by 90, iron ki goli di."* The agent reads the draft back.
+3. Say *"Nahi, 140 by 90."* The draft updates and is flagged high-risk.
+4. Confirm. The visit is saved and a follow-up is scheduled.
+5. Open the Supervisor tab and approve the referral.
+6. Say *"Undo."* The visit and the patient snapshot revert.
+
+## Known limitations
+
+- Push-to-talk, not streaming Live API audio, so no barge-in.
+- Guideline rules are a small illustrative set, not validated clinical logic.
+- Latency values shown in the action log are not measured end to end. Treat them as placeholders until they are wired to real timings.
+- The server's chat, transcription and TTS endpoints do not verify the Firebase ID token. Add token verification and rate limiting before any public deployment.
+- The signed-in user can act as supervisor for their own visits. A real deployment needs a separate supervisor identity.
+- Model names in `server.ts` are tried in order with fallback. Confirm they exist for your key and region.
+
+## Roadmap
+
+- Stream audio with the Gemini Live API for natural interruption and corrections.
+- Verify Firebase ID tokens on every API call.
+- Separate ASHA and supervisor roles with real approval routing.
+- Measure and display true latency per step.
+- Offline capture and Indian-language expansion beyond Hinglish.
+
+## Disclaimer
+
+VoiceVisit is a hackathon prototype for demonstration. It is not a medical device and does not give clinical advice.
