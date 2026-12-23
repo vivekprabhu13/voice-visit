@@ -1,6 +1,6 @@
 ## Demo
 
-▶️ [Watch the 90-second demo](https://drive.google.com/file/d/1UJaLKgj4MuIeYZ5ezBgdrGSFETfQ4s4a/view?usp=drive_link)
+▶️ [Watch the demo](https://drive.google.com/file/d/1UJaLKgj4MuIeYZ5ezBgdrGSFETfQ4s4a/view?usp=drive_link)
 
 *Speak a home visit in Hinglish or English. The agent looks up the patient, checks the guideline rules, reads the record back for confirmation, and escalates high-risk readings (BP ≥ 140/90) for human approval. All patient data in the demo is synthetic.*
 
