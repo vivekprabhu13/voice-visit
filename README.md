@@ -90,6 +90,8 @@ Use Chrome and allow microphone access. Microphone capture needs `localhost` or 
 
 `firebase-applet-config.json` holds the Firebase **web** config. These values identify the project and are public by design. Access is controlled by `firestore.rules` and Authentication. Add your own domain under **Firebase Console → Authentication → Settings → Authorized domains**.
 
+Copy firebase-applet-config.example.json to firebase-applet-config.json and fill in your own Firebase web config.
+
 ## Deploy to Google Cloud Run
 
 ```bash
