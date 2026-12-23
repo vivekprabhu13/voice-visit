@@ -1,3 +1,9 @@
+## Demo
+
+▶️ [Watch the 90-second demo](https://drive.google.com/file/d/1UJaLKgj4MuIeYZ5ezBgdrGSFETfQ4s4a/view?usp=drive_link)
+
+*Speak a home visit in Hinglish or English. The agent looks up the patient, checks the guideline rules, reads the record back for confirmation, and escalates high-risk readings (BP ≥ 140/90) for human approval. All patient data in the demo is synthetic.*
+
 # VoiceVisit — a voice-first visit logger for ASHA workers
 
 > Speak a home visit in Hinglish or English. The agent finds the woman, checks the visit against guideline rules, saves the record, schedules the follow-up, and sends high-risk cases to a supervisor for approval. It reads the result back aloud, and you can correct or undo it.
